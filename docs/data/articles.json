@@ -1,5 +1,33 @@
 [
   {
+    "title": "Introducing Claude Ship",
+    "category": "feature update",
+    "date": "2026-11-23",
+    "summary": "Claude Ship is a beta suite for GitHub pull requests on Team and Enterprise plans, bundling Code Review (GA) with PR Steward and Claude Approvals (beta). Claude reviews PRs, fixes failing checks, merge conflicts, and review feedback, and approves according to a policy file, while the /ship command in Claude Code pushes, opens, and advances a PR. Admins enable it per repo, choose a review level (Quick, Standard, or Deep), and set spend limits, and it is token-billed and unavailable with ZDR, HIPAA configuration, or customer-managed keys.",
+    "url": "https://claude.com/resources/articles/introducing-claude-ship"
+  },
+  {
+    "title": "Linked billing on the Claude Platform",
+    "category": "feature update",
+    "date": "2026-11-17",
+    "summary": "Linked billing, now in beta, lets third-party tools bill customers' Claude API usage to the customer's own Anthropic org. Customers link through a hosted flow, approve each platform, set a monthly spend limit, and can unlink at any time, while platforms no longer store or rotate API keys or build metering and invoicing. Requests run in the platform's org, so customer IP allowlists, encryption keys, and retention settings do not apply, and Linear, Asana, and Warp have announced support.",
+    "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform"
+  },
+  {
+    "title": "The enterprise guide to securing coding agents",
+    "category": "announcement",
+    "date": "2026-11-23",
+    "summary": "This guide for security leaders scaling Claude Code provides an evaluation checklist and a layered-controls framework. It favors judgment-based controls (model training, injection probes, auto mode classifier) over fixed boundaries, and highlights risks such as credential leaks, unvetted dependencies, data exfiltration, and prompt injection. It recommends enterprise controls like centrally locked managed settings, a fresh VM per cloud task, and agent-specific identities for logs, along with least privilege, session telemetry, and a phased pilot on a low-stakes repo.",
+    "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
+  },
+  {
+    "title": "Using a \"chaos loop\" to harden the Claude Docs launch: 60 server errors across billions of requests",
+    "category": "announcement",
+    "date": "2026-11-17",
+    "summary": "Claude ran continuously for about two weeks against a staging cluster to harden the Claude Docs launch, picking stress scenarios, reading telemetry, and proposing and deploying fixes, while humans approved hard-to-undo schema or storage changes. One copy-on-write fix cut a doc's memory from about 3 GB to about 180 MB and estimated pods from 500+ to about 50. The result was 4.6M+ docs and 60 server errors over 2B requests with no rollbacks, though the roughly $125K inference estimate is unverified.",
+    "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+  },
+  {
     "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
     "category": "feature update",
     "date": "2026-11-23",
@@ -12,33 +40,5 @@
     "date": "2026-11-23",
     "summary": "In an interview, KPMG US Vice Chair Todd Lohr discusses deploying frontier AI with sensitive client data. KPMG integrated Claude into its Digital Gateway tax platform as \"Digital Gateway Powered by Claude\" and is an early user of Enterprise Frontier Safeguards to keep data within its own organization. Automated misuse review flags serious misuse for human review, and his advice is to \"adopt and secure at the same time.\"",
     "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data"
-  },
-  {
-    "title": "How the Claude Code team thinks about verification",
-    "category": "announcement",
-    "date": "2026-11-16",
-    "summary": "An engineering post by Addy Osmani explains how agents verify work with evidence, noting that Claude writes about 90% of the Claude Code team's code. It covers three test types (end-to-end, property, and differential), practices such as a per-repo verify skill, a 39-item reliability checklist, and REVIEW.md read from the base branch, and a commit gate with off, observe, and enforce modes. A separate grader improved task success by up to 10 points, shifting the human role toward defining \"done.\"",
-    "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
-  },
-  {
-    "title": "Building strong safety evaluations",
-    "category": "announcement",
-    "date": "2026-11-13",
-    "summary": "Anthropic's engineering guide covers designing, running, and reporting AI safety evaluations. It recommends measuring appropriate response rate with domain rubrics rather than refusal rate, and using multi-turn simulations because single-turn tests saturate. It also stresses validating graders against experts, preregistering, repeating runs, and reporting confidence intervals, and notes that a targeted system prompt raised appropriate response rate from 60% (API) to 94% on claude.ai.",
-    "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
-  },
-  {
-    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-    "category": "feature update",
-    "date": "2026-11-24",
-    "summary": "MCP servers can now publish skills alongside tools, with Skills over MCP in public beta so skills load on demand and update with the server. Tasks (background long jobs) and Elicitation (pausing for user sign-off or input) are now generally available, and File Uploads for sending PDFs, spreadsheets, and images to servers is rolling out soon. Because this is part of the open spec, other compatible clients should be able to support it as well.",
-    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-  },
-  {
-    "title": "Turn artifacts into Mac and Windows apps",
-    "category": "feature update",
-    "date": "2026-11-24",
-    "summary": "Artifacts can be installed as desktop apps on Mac and Windows via \"Install as app\" (beta), each getting its own icon and window, sharing support, and auto-updating when the artifact is edited. Three permission levels are offered: a browser-like default, app permissions for notifications and shortcuts, and full computer access, which lets artifacts act as everyday work tools such as calendar-driven meeting prep with reminders. It is available on all plans but not for HIPAA-ready orgs or hybrid deployments, and it requires internet access and sign-in.",
-    "url": "https://claude.com/resources/articles/install-as-app"
   }
 ]
