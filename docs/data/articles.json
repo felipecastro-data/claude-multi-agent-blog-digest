@@ -1,5 +1,33 @@
 [
   {
+    "title": "The enterprise guide to securing coding agents",
+    "category": "announcement",
+    "date": "2026-11-23",
+    "summary": "This security guide for leaders covers how to bound the risks of Claude Code at scale on Team and Enterprise plans, including six evaluation questions and four risks: leaked credentials, unvetted dependencies, exfiltration, and prompt injection. It recommends layered defenses such as permission rules, hooks, sandboxing, and managed settings, and notes that auto mode is now the default starting mode for interactive sessions on every plan (headless, Agent SDK, and HIPAA use stay manual). It suggests a two-week pilot on a low-sensitivity repo with a constant policy.",
+    "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
+  },
+  {
+    "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
+    "category": "announcement",
+    "date": "2026-11-23",
+    "summary": "Enterprise Frontier Safeguards (EFS) moves from private beta with 100+ customers to public beta, detecting sophisticated misuse without Anthropic or cloud providers retaining customer data, so it works with zero data retention. It adds cross-request pattern monitoring, and flagged activity creates a Safety Case without inputs or outputs, while customers keep their data in their own cloud storage (such as S3 or GCS) and it is not used for training. It is available on Claude Platform, Platform on AWS, Bedrock, and Google Cloud, with Microsoft Foundry coming.",
+    "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+  },
+  {
+    "title": "Linked billing on the Claude Platform",
+    "category": "feature update",
+    "date": "2026-11-17",
+    "summary": "Linked billing is in beta and lets third-party platforms bill customers' Claude API usage without sharing API keys. Customers link their org through a hosted flow, approve each platform, set spend limits, and can unlink at any time, while Anthropic handles approval and billing and platforms see usage by customer. The trade-off is that requests run in the platform's org, so customer IP allowlists, encryption keys, and retention settings do not apply.",
+    "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform"
+  },
+  {
+    "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
+    "category": "announcement",
+    "date": "2026-11-23",
+    "summary": "In an interview, KPMG US Vice Chair Todd Lohr describes integrating Claude into KPMG's Digital Gateway tax platform (\"Digital Gateway Powered by Claude\") and having an early look at Enterprise Frontier Safeguards. He explains that regulated firms can keep client data in a controlled cloud while using frontier models. His takeaway is that firms should adopt and secure AI at the same time, since waiting is unlikely to work.",
+    "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data"
+  },
+  {
     "title": "MCP servers can now ship skills, run tasks, and more with Claude",
     "category": "feature update",
     "date": "2026-11-24",
@@ -12,33 +40,5 @@
     "date": "2026-11-30",
     "summary": "Projects in beta add a coordinator chat in each project that splits work into parallel threads, using project instructions and memory, with cloud threads that keep running when the laptop is closed. Existing projects become \"classic projects,\" and the feature is on by default for Team from Dec 9 unless an Owner opts out, while Enterprise must enable it and HIPAA and ZDR workspaces are not eligible. Projects use plan limits faster, though pricing is unchanged.",
     "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-  },
-  {
-    "title": "Turn artifacts into Mac and Windows apps",
-    "category": "feature update",
-    "date": "2026-11-24",
-    "summary": "The \"Install as app\" beta turns an artifact into a desktop app with its own icon and window, and it auto-updates when the artifact is edited and can use Claude and connectors. It offers three permission levels (default, app permissions, and full computer access) and re-asks for permission after updates. It is available on all plans but not for HIPAA-ready or hybrid deployments, and Enterprise must be enabled by an owner; usage counts toward plan limits.",
-    "url": "https://claude.com/resources/articles/install-as-app"
-  },
-  {
-    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-    "category": "announcement",
-    "date": "2026-11-30",
-    "summary": "Mythos 5.2, Opus 5.5, and Sonnet 5.5 are now available through Amazon Bedrock in AWS GovCloud (US), marking the first Mythos availability in GovCloud and usable for ITAR workloads by approved customers. Access is limited to Cyber Verification Program organizations, which reported 129,000+ verified vulnerabilities from April to July 2026. The post notes that validation and remediation are becoming the bottleneck.",
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-  },
-  {
-    "title": "Migrating our Messages API to Rust",
-    "category": "announcement",
-    "date": "2026-11-25",
-    "summary": "This engineering post describes moving the Messages API from Python to Rust, using the production Python API as a reference by replaying outputs and grouping diffs by fingerprint, with Claude agents fixing mismatches. The result was about 70% less CPU, roughly 20% lower median time to first token, and 80%+ less memory per request, achieved without downtime. The authors found that verification, not code generation, was the bottleneck.",
-    "url": "https://www.anthropic.com/research/migrating-api-to-rust"
-  },
-  {
-    "title": "Introducing Claude Ship",
-    "category": "feature update",
-    "date": "2026-11-23",
-    "summary": "Claude Ship is a beta suite for GitHub pull requests on Team and Enterprise plans, bundling Code Review (GA) with PR Steward and Claude Approvals (beta). Claude reviews PRs, fixes failing checks, merge conflicts, and review feedback, and approves according to a policy file, while the /ship command in Claude Code pushes, opens, and advances a PR. Admins enable it per repo, choose a review level (Quick, Standard, or Deep), and set spend limits, and it is token-billed and unavailable with ZDR, HIPAA configuration, or customer-managed keys.",
-    "url": "https://claude.com/resources/articles/introducing-claude-ship"
   }
 ]
