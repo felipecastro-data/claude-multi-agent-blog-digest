@@ -1,44 +1,44 @@
 [
   {
-    "title": "The enterprise guide to securing coding agents",
-    "category": "announcement",
-    "date": "2026-11-23",
-    "summary": "This security guide for leaders covers how to bound the risks of Claude Code at scale on Team and Enterprise plans, including six evaluation questions and four risks: leaked credentials, unvetted dependencies, exfiltration, and prompt injection. It recommends layered defenses such as permission rules, hooks, sandboxing, and managed settings, and notes that auto mode is now the default starting mode for interactive sessions on every plan (headless, Agent SDK, and HIPAA use stay manual). It suggests a two-week pilot on a low-sensitivity repo with a constant policy.",
-    "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
-  },
-  {
-    "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-    "category": "announcement",
-    "date": "2026-11-23",
-    "summary": "Enterprise Frontier Safeguards (EFS) moves from private beta with 100+ customers to public beta, detecting sophisticated misuse without Anthropic or cloud providers retaining customer data, so it works with zero data retention. It adds cross-request pattern monitoring, and flagged activity creates a Safety Case without inputs or outputs, while customers keep their data in their own cloud storage (such as S3 or GCS) and it is not used for training. It is available on Claude Platform, Platform on AWS, Bedrock, and Google Cloud, with Microsoft Foundry coming.",
-    "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-  },
-  {
-    "title": "Linked billing on the Claude Platform",
-    "category": "feature update",
-    "date": "2026-11-17",
-    "summary": "Linked billing is in beta and lets third-party platforms bill customers' Claude API usage without sharing API keys. Customers link their org through a hosted flow, approve each platform, set spend limits, and can unlink at any time, while Anthropic handles approval and billing and platforms see usage by customer. The trade-off is that requests run in the platform's org, so customer IP allowlists, encryption keys, and retention settings do not apply.",
-    "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform"
-  },
-  {
-    "title": "KPMG's Todd Lohr on AI when your data is also your clients' data",
-    "category": "announcement",
-    "date": "2026-11-23",
-    "summary": "In an interview, KPMG US Vice Chair Todd Lohr describes integrating Claude into KPMG's Digital Gateway tax platform (\"Digital Gateway Powered by Claude\") and having an early look at Enterprise Frontier Safeguards. He explains that regulated firms can keep client data in a controlled cloud while using frontier models. His takeaway is that firms should adopt and secure AI at the same time, since waiting is unlikely to work.",
-    "url": "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data"
-  },
-  {
-    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+    "title": "\"Install as app\" turns Claude artifacts into Mac and Windows apps",
     "category": "feature update",
     "date": "2026-11-24",
-    "summary": "Skills over MCP is in public beta, letting servers publish skills alongside tools for on-demand loading, and Tasks and Elicitation are now generally available for long-running jobs and user input or sign-off requests. File Uploads are rolling out soon and bypass the context window. Because these are part of the open MCP spec, other clients can support them, enabling longer multi-step agent work with more oversight.",
-    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+    "summary": "The \"Install as app\" beta turns Claude artifacts into desktop apps on Mac and Windows, each with its own icon and window, shareable, and auto-updating when the artifact is edited. Apps can send notifications and add menu bar or system tray items, with three permission levels (browser-equivalent default, app permissions, or full computer access), and approval covers only the current version. App requests to Claude count toward plan usage limits.",
+    "url": "https://claude.com/resources/articles/install-as-app"
   },
   {
-    "title": "Claude projects are now in beta on Team and Enterprise plans",
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
     "category": "feature update",
+    "date": "2026-12-02",
+    "summary": "Claude Managed Agents on Amazon Bedrock enters public preview, letting teams build and run long-running autonomous Claude agents with AWS operating the service. Prompts, outputs, memory, and session history stay in AWS, and tools run in isolated AgentCore Runtime sandboxes, with encryption, IAM, and CloudTrail governance. It is an alternative to Claude Platform on AWS, which Anthropic operates, and carries no extra charge beyond Bedrock model pricing and AWS resource costs.",
+    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+  },
+  {
+    "title": "New ways to build with Claude on AWS",
+    "category": "announcement",
+    "date": "2026-12-02",
+    "summary": "Tied to AWS re:Invent, this announcement covers two new options: Managed Agents on Bedrock and Claude via AWS AI Factories. Both target regulated organizations with data residency or sovereignty needs, such as banks. Enterprise Frontier Safeguards is in public beta but does not yet cover Managed Agents sessions.",
+    "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+  },
+  {
+    "title": "Run Claude on premises via AWS AI Factories",
+    "category": "announcement",
+    "date": "2026-12-02",
+    "summary": "Claude can run in a customer's own data center on a dedicated AWS AI Factory, built and operated by AWS and served through Amazon Bedrock inside the Factory. Inference and data stay on premises, and the Factory includes Claude Opus, Sonnet, and Haiku, with new models added as they launch in AWS Regions. This helps regulated and sovereignty-bound organizations avoid building AI infrastructure themselves, though it is limited to approved geographies and requires contacting the Anthropic account team.",
+    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+  },
+  {
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "category": "announcement",
     "date": "2026-11-30",
-    "summary": "Projects in beta add a coordinator chat in each project that splits work into parallel threads, using project instructions and memory, with cloud threads that keep running when the laptop is closed. Existing projects become \"classic projects,\" and the feature is on by default for Team from Dec 9 unless an Owner opts out, while Enterprise must enable it and HIPAA and ZDR workspaces are not eligible. Projects use plan limits faster, though pricing is unchanged.",
-    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+    "summary": "Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 are available via Bedrock in AWS GovCloud (US) for verified cyber defenders through Anthropic's Cyber Verification Program, which not all applicants pass. This is the first Mythos availability in GovCloud and the first region supporting ITAR-subject workloads with Mythos. Earlier limited-access participants reported at least 129,000 verified vulnerabilities from April to July 2026, and humans must still verify, prioritize, and approve fixes.",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+  },
+  {
+    "title": "Migrating our Messages API to Rust",
+    "category": "announcement",
+    "date": "2026-11-25",
+    "summary": "Anthropic moved the core request path of its Messages API from Python to Rust, with Claude writing the first version in about a week. The migration was verified by shadowing production traffic against the live Python API and comparing each step, with nested Claude agent loops fixing differences and humans reviewing at key points. Results included about 70% less CPU per request, about 20% lower median time to first token, and no downtime, showing that verification rather than code writing is the bottleneck for large live-system migrations.",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust"
   }
 ]
