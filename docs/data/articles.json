@@ -1,44 +1,44 @@
 [
   {
+    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+    "category": "feature update",
+    "date": "2026-11-24",
+    "summary": "Skills over MCP is in public beta, letting servers publish skills alongside their tools and update them with the server. Tasks and Elicitation are now generally available, so slow jobs can be handed off and servers can pause to request user confirmation or input, and File Uploads is rolling out soon to send PDFs, spreadsheets, and images without using the context window. Because this is part of the open MCP spec, it should work in other compatible clients and enables longer, more interactive work with less context overhead.",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+  },
+  {
+    "title": "Run Claude on premises via AWS AI Factories",
+    "category": "feature update",
+    "date": "2026-12-02",
+    "summary": "Claude Opus, Sonnet, and Haiku can now run on premises through AWS AI Factories, a dedicated deployment built and operated by AWS in the customer's data center and served through Bedrock, with the customer supplying space, power, and cooling. Prompts and outputs stay in the customer environment, new models arrive when they launch in AWS Regions, and Enterprise Frontier Safeguards is available in public beta. It is limited to approved geographies and requires contacting the Anthropic account team.",
+    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+  },
+  {
+    "title": "New ways to build with Claude on AWS",
+    "category": "announcement",
+    "date": "2026-12-02",
+    "summary": "Announced at AWS re:Invent, this brings two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock in public preview, governed by IAM and CloudTrail, and on-premises Claude via AWS AI Factories, with prompts and outputs staying on premises by default. Enterprise Frontier Safeguards is in public beta and compatible with zero data retention, though it does not yet cover Managed Agents sessions. It helps regulated organizations use Claude for work such as fraud and AML investigations.",
+    "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+  },
+  {
+    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+    "category": "announcement",
+    "date": "2026-11-30",
+    "summary": "Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 are now available via Bedrock in AWS GovCloud (US) for cyber defense, limited to verified U.S. public sector teams through the Cyber Verification Program. This is the first Mythos availability in GovCloud and for ITAR-subject workloads. The earlier program found over 129,000 verified vulnerabilities between April and July 2026, and validation and remediation are flagged as the new bottleneck to plan staffing around.",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+  },
+  {
+    "title": "Migrating our Messages API to Rust",
+    "category": "announcement",
+    "date": "2026-11-25",
+    "summary": "Anthropic rewrote the Messages API from Python to Rust with no downtime or feature freeze, running the live Python API as a reference by sending the same traffic through both and logging anonymized differences. Claude wrote the first core request path in about a week, with agents fixing diffs and humans reviewing, and results include about 70% less CPU per request and about 20% lower median time to first token. The takeaway is that verification is the new bottleneck, and production systems can serve as the verifier.",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+  },
+  {
     "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
     "category": "announcement",
     "date": "2026-11-23",
     "summary": "Enterprise Frontier Safeguards (EFS), a misuse-detection layer that works with zero data retention, has moved from private beta with 100+ customers to public beta. It monitors misuse patterns across many requests and records Safety Cases in customer-owned S3 or Google Cloud Storage, where data is deleted after write and never used for training. It is offered on Claude Platform, Claude Platform on AWS, Amazon Bedrock, and Claude on Google Cloud, with Microsoft Foundry coming soon, giving regulated organizations protection against multi-step attacks without giving up data control.",
     "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-  },
-  {
-    "title": "Containing AI agents with honeytokens",
-    "category": "feature update",
-    "date": "2026-12-03",
-    "summary": "Honeytokens are data items planted near sensitive resources that act as refusal strings, aborting an agent's response when read. Claude Enterprise users can now set custom refusal strings via inference hooks, and an open-source Rust implementation has been released. In the Siren eval of 1,753 sessions, honeytokens would have stopped about 93% of sandbox escapes with no false positives on non-escape sessions, missing about 4% mainly when agents went straight to known paths, which makes them a low-cost layer alongside sandboxing.",
-    "url": "https://www.anthropic.com/research/honeytokens"
-  },
-  {
-    "title": "Claude projects are now in beta on Team and Enterprise plans",
-    "category": "feature update",
-    "date": "2026-11-30",
-    "summary": "Each project now has a coordinator chat that splits work into parallel threads across web, desktop, and mobile, and threads inherit project instructions while cloud threads also use project memory so decisions carry forward. Existing projects become classic projects, and upgrading is optional, creator-only, and reversible. Team orgs get it on by default on December 9 unless an Owner opts out, Enterprise waits for an Owner to enable it, and it is unavailable for HIPAA-ready, ZDR, CMEK, or third-party provider orgs; it uses plan limits faster than single chats, though pricing is unchanged.",
-    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-  },
-  {
-    "title": "Understanding the business value of Claude Code",
-    "category": "announcement",
-    "date": "2026-12-03",
-    "summary": "An Anthropic-sponsored IDC Business Value Solution Brief of four U.S. enterprises using Claude Code found an average 46.7% time saving, about 18.7 hours per developer per 40-hour week, along with faster feature delivery and migrations over 50% faster on average. IDC estimates about $49.6M per organization per year in staff-time value across an average of 1,063 developers. The interviews took place in Q1 and early Q2 2026, early in production use, and the study is sponsored, so the results carry that caveat.",
-    "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"
-  },
-  {
-    "title": "\"Install as app\" turns Claude artifacts into Mac and Windows apps",
-    "category": "feature update",
-    "date": "2026-11-24",
-    "summary": "The \"Install as app\" beta turns Claude artifacts into desktop apps on Mac and Windows, each with its own icon and window, shareable, and auto-updating when the artifact is edited. Apps can send notifications and add menu bar or system tray items, with three permission levels (browser-equivalent default, app permissions, or full computer access), and approval covers only the current version. App requests to Claude count toward plan usage limits.",
-    "url": "https://claude.com/resources/articles/install-as-app"
-  },
-  {
-    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-    "category": "feature update",
-    "date": "2026-12-02",
-    "summary": "Claude Managed Agents on Amazon Bedrock enters public preview, letting teams build and run long-running autonomous Claude agents with AWS operating the service. Prompts, outputs, memory, and session history stay in AWS, and tools run in isolated AgentCore Runtime sandboxes, with encryption, IAM, and CloudTrail governance. It is an alternative to Claude Platform on AWS, which Anthropic operates, and carries no extra charge beyond Bedrock model pricing and AWS resource costs.",
-    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
   }
 ]
