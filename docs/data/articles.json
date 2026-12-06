@@ -1,44 +1,44 @@
 [
   {
+    "title": "Containing AI agents with honeytokens",
+    "category": "feature update",
+    "date": "2026-12-03",
+    "summary": "Anthropic introduced honeytokens, decoy credentials placed where AI agents should not go, paired with refusal strings so an agent that reads one is halted rather than merely flagged. An open-source Rust implementation is released and works with inference hooks for Claude Enterprise, and in replayed Siren sessions about 93% of sandbox escapes would have been stopped with no false positives in scope. It adds a layer on top of sandboxing, though agents going straight to a known target can avoid it.",
+    "url": "https://www.anthropic.com/research/honeytokens"
+  },
+  {
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+    "category": "feature update",
+    "date": "2026-12-02",
+    "summary": "Bedrock customers can now build and deploy autonomous Claude agents in public preview, with AWS managing the infrastructure. Tools run in sandboxes in the customer's AWS account with access to S3 files and AgentCore Gateway, while prompts, outputs, memory, and session history stay in AWS under IAM, encryption, and CloudTrail. There is no added charge beyond standard Bedrock rates plus AWS resource costs, and it is the second AWS route to Managed Agents alongside Claude Platform on AWS.",
+    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
+  },
+  {
+    "title": "Claude projects are now in beta on Team and Enterprise plans",
+    "category": "feature update",
+    "date": "2026-11-30",
+    "summary": "Each Claude project is built around one coordinator chat that runs work in parallel threads, aimed at multi-part work such as launches, migrations, and multi-repo updates across web, desktop, and mobile. Existing projects become classic projects, and Team organizations get the feature on by default from December 9 unless an Owner opts out, while Enterprise stays off until enabled. HIPAA-ready and ZDR configurations are not eligible.",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+  },
+  {
+    "title": "Turn artifacts into Mac and Windows apps",
+    "category": "feature update",
+    "date": "2026-11-24",
+    "summary": "Artifacts can be installed as desktop apps in beta via \"Install as app,\" with each app getting its own icon and window, shareability, and automatic updates when the artifact is edited. Three permission levels are offered: browser-equivalent, extra features such as notifications and menu bar, and full computer access limited to a user's own or org apps. Claude requests count toward plan usage limits, and the apps are not reviewed by Anthropic and are unavailable for HIPAA-ready or hybrid deployments.",
+    "url": "https://claude.com/resources/articles/install-as-app"
+  },
+  {
+    "title": "Understanding the business value of Claude Code",
+    "category": "announcement",
+    "date": "2026-12-03",
+    "summary": "An Anthropic-sponsored IDC Business Value Solution Brief of four U.S. enterprises reports an average 46.7% time saving, about 18.7 hours per developer per 40-hour week, and roughly $49.6M per organization per year in developer time value. Reported gains include faster feature delivery, more releases, faster legacy onboarding, and modernization over 50% faster. Because the study is sponsored, the figures should be validated against your own metrics.",
+    "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"
+  },
+  {
     "title": "MCP servers can now ship skills, run tasks, and more with Claude",
     "category": "feature update",
     "date": "2026-11-24",
     "summary": "Skills over MCP is in public beta, letting servers publish skills alongside their tools and update them with the server. Tasks and Elicitation are now generally available, so slow jobs can be handed off and servers can pause to request user confirmation or input, and File Uploads is rolling out soon to send PDFs, spreadsheets, and images without using the context window. Because this is part of the open MCP spec, it should work in other compatible clients and enables longer, more interactive work with less context overhead.",
     "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-  },
-  {
-    "title": "Run Claude on premises via AWS AI Factories",
-    "category": "feature update",
-    "date": "2026-12-02",
-    "summary": "Claude Opus, Sonnet, and Haiku can now run on premises through AWS AI Factories, a dedicated deployment built and operated by AWS in the customer's data center and served through Bedrock, with the customer supplying space, power, and cooling. Prompts and outputs stay in the customer environment, new models arrive when they launch in AWS Regions, and Enterprise Frontier Safeguards is available in public beta. It is limited to approved geographies and requires contacting the Anthropic account team.",
-    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
-  },
-  {
-    "title": "New ways to build with Claude on AWS",
-    "category": "announcement",
-    "date": "2026-12-02",
-    "summary": "Announced at AWS re:Invent, this brings two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock in public preview, governed by IAM and CloudTrail, and on-premises Claude via AWS AI Factories, with prompts and outputs staying on premises by default. Enterprise Frontier Safeguards is in public beta and compatible with zero data retention, though it does not yet cover Managed Agents sessions. It helps regulated organizations use Claude for work such as fraud and AML investigations.",
-    "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
-  },
-  {
-    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-    "category": "announcement",
-    "date": "2026-11-30",
-    "summary": "Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 are now available via Bedrock in AWS GovCloud (US) for cyber defense, limited to verified U.S. public sector teams through the Cyber Verification Program. This is the first Mythos availability in GovCloud and for ITAR-subject workloads. The earlier program found over 129,000 verified vulnerabilities between April and July 2026, and validation and remediation are flagged as the new bottleneck to plan staffing around.",
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
-  },
-  {
-    "title": "Migrating our Messages API to Rust",
-    "category": "announcement",
-    "date": "2026-11-25",
-    "summary": "Anthropic rewrote the Messages API from Python to Rust with no downtime or feature freeze, running the live Python API as a reference by sending the same traffic through both and logging anonymized differences. Claude wrote the first core request path in about a week, with agents fixing diffs and humans reviewing, and results include about 70% less CPU per request and about 20% lower median time to first token. The takeaway is that verification is the new bottleneck, and production systems can serve as the verifier.",
-    "url": "https://www.anthropic.com/research/migrating-api-to-rust"
-  },
-  {
-    "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-    "category": "announcement",
-    "date": "2026-11-23",
-    "summary": "Enterprise Frontier Safeguards (EFS), a misuse-detection layer that works with zero data retention, has moved from private beta with 100+ customers to public beta. It monitors misuse patterns across many requests and records Safety Cases in customer-owned S3 or Google Cloud Storage, where data is deleted after write and never used for training. It is offered on Claude Platform, Claude Platform on AWS, Amazon Bedrock, and Claude on Google Cloud, with Microsoft Foundry coming soon, giving regulated organizations protection against multi-step attacks without giving up data control.",
-    "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
   }
 ]
