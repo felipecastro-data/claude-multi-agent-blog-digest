@@ -1,44 +1,44 @@
 [
   {
-    "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta",
-    "category": "feature update",
-    "date": "2026-11-23",
-    "summary": "Enterprise Frontier Safeguards (EFS) adds automated misuse monitoring on top of zero data retention (ZDR) and has moved from private to public beta on Claude Platform, Claude Platform on AWS, Bedrock, and Claude on Google Cloud, with Microsoft Foundry coming. Customers keep inputs and outputs in their own cloud storage, while risk detection creates Safety Cases without them and can catch attacks split across many harmless-looking requests. There is no human review of data and no training use, and customers control keys and access.",
-    "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+    "title": "Claude Tag is now generally available in Slack",
+    "category": "announcement",
+    "date": "2026-12-08",
+    "summary": "Claude Tag is now generally available in Slack, letting users tag @Claude in a thread or have it monitor a channel to triage, investigate, and finish work. The GA follows a June beta and adds personal connectors, group DM support, and Slack Connect channel support, while Enterprise gets delegated admin and a Claude Tag API (beta). It is offered on Team and Enterprise plans with no per-seat Slack charge, usage is billed under spend limits, and it is not covered by a BAA; Carvana reported a 56% drop in alert volume in one channel.",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
   },
   {
-    "title": "Run Claude on premises via AWS AI Factories",
+    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
     "category": "feature update",
     "date": "2026-12-02",
-    "summary": "Enterprises can run Claude in their own data centers on a dedicated AWS-built and AWS-operated deployment served through Bedrock, with the customer supplying space, power, and cooling so inference stays fully on premises. It includes Opus, Sonnet, and Haiku, with Fable access varying by geography and new models following Region launches. Offered in approved geographies through an Anthropic account team with EFS in public beta, it suits strict data residency, sovereignty, and confidentiality requirements.",
-    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+    "summary": "Claude Managed Agents for Amazon Bedrock is in public preview, providing APIs for building and running long-running agents on infrastructure operated by AWS. Prompts, outputs, memory, and session history stay within AWS, while tools run in sandboxes in the customer's AWS account with encryption at rest, IAM policies, and CloudTrail auditing. S3 files and MCP tools are reachable via AgentCore Gateway, and there is no extra charge beyond standard Bedrock usage and AWS resources.",
+    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
   },
   {
-    "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-    "category": "announcement",
+    "title": "Claude projects are now in beta on Team and Enterprise plans",
+    "category": "feature update",
     "date": "2026-11-30",
-    "summary": "Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 are available for cyber defense via Bedrock in AWS GovCloud (US), limited to verified U.S. public sector teams through the Cyber Verification Program. It is the first GovCloud offering of Mythos and the first region allowing ITAR-subject workloads. An earlier limited program found at least 129,000 verified vulnerabilities between April and July 2026, so validation and remediation capacity is now the bottleneck.",
-    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+    "summary": "Claude projects are in beta on Team and Enterprise plans: users describe a job in one main chat, and a coordinator chat breaks it into parallel threads that inherit the project instructions. Older projects become classic projects, and upgrading is optional and archives the original; Team orgs get the beta by default on Dec 9 unless an Owner opts out, while Enterprise stays off until enabled. Projects consume plan limits faster than single chats, pricing is unchanged, and HIPAA-ready and ZDR setups are unsupported.",
+    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
   },
   {
-    "title": "New ways to build with Claude on AWS",
-    "category": "announcement",
-    "date": "2026-12-02",
-    "summary": "Around AWS re:Invent, two new ways to use Claude on AWS were announced: Claude Managed Agents for Amazon Bedrock in public preview for long-running agents run by AWS, and Claude via AWS AI Factories, which places Claude in a customer's own data center operated by AWS. Both work with IAM and CloudTrail, and EFS is in public beta but does not yet cover Managed Agents sessions. The options help with data residency and sovereignty needs.",
-    "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "category": "feature update",
+    "date": "2026-12-08",
+    "summary": "Intuit's QuickBooks plugin and Intuit Accountant Suite plugin are in beta for Claude in the U.S. on all Claude plans, giving read/write access to the general ledger to categorize transactions, reconcile, manage bills, and draft invoice reminders. Claude proposes changes that users approve before saving, and the changes are linked to the conversation. Accountants can manage multiple clients' books under their firm's standards.",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
   },
   {
-    "title": "Migrating our Messages API to Rust",
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
     "category": "announcement",
-    "date": "2026-11-25",
-    "summary": "Anthropic moved its Messages API from Python to Rust while it was live, with Claude writing the first Rust core request path in about a week while verification took longer. The team replayed production traffic through both versions, grouped mismatches by fingerprint, and reported about 70% less CPU per request, about 20% lower median time to first token, and no downtime. Verification rather than code writing is now the main migration constraint, and humans reviewed judgment calls.",
-    "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    "date": "2026-12-08",
+    "summary": "Workload Authorization Grant (WAG) is an OAuth-based open standard that gives AI agents traceable identity and scoped access, with each agent receiving its own short-lived credential in place of shared API keys or service accounts. It is supported in Claude Tag (public beta) and Claude Managed Agents (private beta), with Datadog, PostHog, and Defakto supporting it, Okta building support, and CVS Health using it. A proposed IETF draft is co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity.",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant"
   },
   {
-    "title": "How Anthropic's engineers turn ideas into AI agents",
+    "title": "Containing AI agents with honeytokens",
     "category": "announcement",
-    "date": "2026-12-07",
-    "summary": "Anthropic's forward deployed engineers published a five-phase, 13-step playbook for taking an idea to a production AI agent in enterprises, covering prioritization, discovery and design, build and eval, go-live sign-off, and maintenance. It notes that prototypes take days while production takes longer because of system access and risk review. Methods such as evals built from production snapshots, agreed acceptance criteria, and shadow mode beside the current team help teams anticipate late-stage issues and reuse a shared agent platform.",
-    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+    "date": "2026-12-03",
+    "summary": "Anthropic released an open-source Rust implementation of honeytokens, planted fake secrets that act as refusal strings so that reading one aborts the model response. It works with Claude Enterprise inference hooks, and the tokens are customizable and rotatable. In replayed Siren eval sessions it would have stopped about 93% of sandbox escapes with no false positives in scope, though it is a low-cost layer alongside sandboxing and is ineffective if the agent never probes its environment.",
+    "url": "https://www.anthropic.com/research/honeytokens"
   }
 ]
