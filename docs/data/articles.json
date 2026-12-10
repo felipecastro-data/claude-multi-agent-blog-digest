@@ -1,44 +1,44 @@
 [
   {
-    "title": "Claude Tag is now generally available in Slack",
+    "title": "Keep agents working while they wait for tools",
+    "category": "feature update",
+    "date": "2026-12-09",
+    "summary": "Async tools are generally available in the Messages API and in public beta in Claude Managed Agents, so Claude no longer blocks while waiting for a tool result. The app signals that a result is coming and delivers it when ready, chosen per call, letting Claude keep working (for example, writing release notes while a 20-minute test suite runs). This requires Claude Opus 4.8 or newer, and on Bedrock, Google Cloud, and Foundry it is available only through the Messages API.",
+    "url": "https://claude.com/resources/articles/async-tools"
+  },
+  {
+    "title": "Find and build on artifacts your coworkers share",
+    "category": "feature update",
+    "date": "2026-12-09",
+    "summary": "Explore is a beta page in the Claude web and desktop apps for finding and building on colleagues' artifacts, such as interactive dashboards and calculators. Team and Enterprise get a company-only Explore page (Enterprise is off by default until an owner enables it), and \"Make your own\" creates a private copy to modify while creators control sharing via \"Show on Explore.\" Copies may include the original's files and saved data, so users should check before sharing; Klaviyo reports 7,000+ artifacts this year.",
+    "url": "https://claude.com/resources/articles/explore-artifacts"
+  },
+  {
+    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "category": "feature update",
+    "date": "2026-12-09",
+    "summary": "Enterprise organizations can apply existing Microsoft Purview sensitivity labels to Claude use, and owners can block labels in the Microsoft 365 connector and in Claude for Excel, PowerPoint, Word, and Outlook. A beta of file checks via inference hooks lets an organization's own data security tools allow or deny attached files, and denied files are neither stored nor sent. Compliance API Activity Feed upload events can include label IDs for SIEM alerting, but coverage is partial, so the documentation's limitations should be checked.",
+    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+  },
+  {
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
     "category": "announcement",
     "date": "2026-12-08",
-    "summary": "Claude Tag is now generally available in Slack, letting users tag @Claude in a thread or have it monitor a channel to triage, investigate, and finish work. The GA follows a June beta and adds personal connectors, group DM support, and Slack Connect channel support, while Enterprise gets delegated admin and a Claude Tag API (beta). It is offered on Team and Enterprise plans with no per-seat Slack charge, usage is billed under spend limits, and it is not covered by a BAA; Carvana reported a 56% drop in alert volume in one channel.",
-    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+    "summary": "An engineering post explains how code review avoided becoming a bottleneck as PRs doubled roughly every 45 days. Claude Approvals uses deterministic checks and risk and scope classifiers to decide who must approve, requiring reapproval only when intent changes, and was tuned against real incidents and reverts. Results include 96% of changes landing with one human or fewer, reverts falling from 4.9 to 1.6 per 1,000 changes, and the claude.ai median push-to-production time dropping from 21 hours to 8.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
   },
   {
-    "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
-    "category": "feature update",
-    "date": "2026-12-02",
-    "summary": "Claude Managed Agents for Amazon Bedrock is in public preview, providing APIs for building and running long-running agents on infrastructure operated by AWS. Prompts, outputs, memory, and session history stay within AWS, while tools run in sandboxes in the customer's AWS account with encryption at rest, IAM policies, and CloudTrail auditing. S3 files and MCP tools are reachable via AgentCore Gateway, and there is no extra charge beyond standard Bedrock usage and AWS resources.",
-    "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"
-  },
-  {
-    "title": "Claude projects are now in beta on Team and Enterprise plans",
-    "category": "feature update",
-    "date": "2026-11-30",
-    "summary": "Claude projects are in beta on Team and Enterprise plans: users describe a job in one main chat, and a coordinator chat breaks it into parallel threads that inherit the project instructions. Older projects become classic projects, and upgrading is optional and archives the original; Team orgs get the beta by default on Dec 9 unless an Owner opts out, while Enterprise stays off until enabled. Projects consume plan limits faster than single chats, pricing is unchanged, and HIPAA-ready and ZDR setups are unsupported.",
-    "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-  },
-  {
-    "title": "Bringing QuickBooks Financial Platform into Claude",
-    "category": "feature update",
-    "date": "2026-12-08",
-    "summary": "Intuit's QuickBooks plugin and Intuit Accountant Suite plugin are in beta for Claude in the U.S. on all Claude plans, giving read/write access to the general ledger to categorize transactions, reconcile, manage bills, and draft invoice reminders. Claude proposes changes that users approve before saving, and the changes are linked to the conversation. Accountants can manage multiple clients' books under their firm's standards.",
-    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
-  },
-  {
-    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "title": "Unhobbling agent harnesses",
     "category": "announcement",
     "date": "2026-12-08",
-    "summary": "Workload Authorization Grant (WAG) is an OAuth-based open standard that gives AI agents traceable identity and scoped access, with each agent receiving its own short-lived credential in place of shared API keys or service accounts. It is supported in Claude Tag (public beta) and Claude Managed Agents (private beta), with Datadog, PostHog, and Defakto supporting it, Okta building support, and CVS Health using it. A proposed IETF draft is co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity.",
-    "url": "https://claude.com/resources/articles/workload-authorization-grant"
+    "summary": "A Lance Martin post argues that prescriptive harness scaffolding added for older model weaknesses now constrains newer models, citing anti-patterns such as verification rituals, per-step reviewers, mandatory sub-agents, tiny token budgets, and IMPORTANT/MUST boosters. Benchmarks show a per-tool-call reviewer added 89% to cost and a mandated sub-agent 55% with no accuracy gain, while a 6k token budget resolved 41% of cases versus 100% at 40k. Suggested fixes are to give goals, reasons, and completion criteria, prefer general tools, and use the effort parameter, and the /doctor prompt-audit and /claude-api harness-audit commands cut cost about 23% on planted anti-patterns.",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
   },
   {
-    "title": "Containing AI agents with honeytokens",
+    "title": "How Anthropic's engineers turn ideas into AI agents",
     "category": "announcement",
-    "date": "2026-12-03",
-    "summary": "Anthropic released an open-source Rust implementation of honeytokens, planted fake secrets that act as refusal strings so that reading one aborts the model response. It works with Claude Enterprise inference hooks, and the tokens are customizable and rotatable. In replayed Siren eval sessions it would have stopped about 93% of sandbox escapes with no false positives in scope, though it is a low-cost layer alongside sandboxing and is ineffective if the agent never probes its environment.",
-    "url": "https://www.anthropic.com/research/honeytokens"
+    "date": "2026-12-07",
+    "summary": "Anthropic's forward deployed engineering playbook lays out five phases and 13 steps, from prioritization to maintenance, for building enterprise agents. It front-loads data access, environment setup, and security review on day one, agrees on acceptance criteria before building, and builds evals from live production snapshots with SMEs reviewing output and a held-out set to prevent overfitting. The post notes that the build is rarely the long pole, since access, scope, and sign-off take longer, and that the repeatable process and reusable components carry over to later agents.",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
   }
 ]

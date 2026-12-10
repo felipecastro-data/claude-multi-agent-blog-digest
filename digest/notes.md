@@ -1,95 +1,99 @@
+## Find and build on artifacts your coworkers share
+- Explore is a beta page in Claude web/desktop apps for finding and building on artifacts (interactive dashboards, calculators)
+- Team and Enterprise get a company-only Explore page; a public page exists but not in EU/UK; Enterprise off by default until owner enables
+- "Make your own" creates a private copy to modify; creators control sharing via "Show on Explore"; Ultra users can claim public usernames
+- Lets teams reuse colleagues' work; Klaviyo reports 7,000+ artifacts this year
+- Caveat: copies may include original's files and saved data, so check before sharing
+Category: feature update
+Date: 2026-12-09
+URL: https://claude.com/resources/articles/explore-artifacts
+
+## Keep agents working while they wait for tools
+- Async tools are GA in the Messages API and public beta in Claude Managed Agents
+- Claude no longer blocks on tool results; the app signals a result is coming later and sends it when ready, chosen per call
+- Example: write release notes while a 20-minute test suite runs
+- Managed Agents: enabled at session creation; subagents keep working and Claude can respond to messages meanwhile
+- Requires Claude Opus 4.8 or newer; on Bedrock, Google Cloud, Foundry only via Messages API
+Category: feature update
+Date: 2026-12-09
+URL: https://claude.com/resources/articles/async-tools
+
+## Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
+- Enterprise orgs can apply existing Purview sensitivity labels to Claude use
+- Owners can block labels in the Microsoft 365 connector and Claude for Excel, PowerPoint, Word, Outlook
+- Beta file checks via inference hooks let own data security tools allow/deny attached files; denied files are not stored or sent
+- Compliance API Activity Feed upload events can include label IDs for SIEM alerting
+- Coverage is partial; check documentation limitations
+Category: feature update
+Date: 2026-12-09
+URL: https://claude.com/resources/articles/microsoft-purview-sensitivity-labels
+
 ## Claude Tag is now generally available in Slack
-- Slack integration: tag @Claude in a thread or let it monitor a channel to triage, investigate, and finish work
-- GA after June beta; adds personal connectors, group DM support, Slack Connect channel support
-- Enterprise gets delegated admin and a Claude Tag API (beta)
-- Carvana reported 56% drop in alert volume in one channel
-- Team/Enterprise plans, no per-seat Slack charge; usage billed under spend limits; not covered by BAA
+- Tag @Claude in Slack threads or have it monitor channels to triage, investigate, and complete tasks
+- GA after June beta; adds personal connectors, group DMs, Slack Connect channels, delegated admin, and Claude Tag API (beta); 20,000+ orgs weekly
+- Starts with no external access; admins control connectors per channel; sandboxed sessions, permission checker, audit logs
+- Carvana cut alert volume in one channel by 56%
+- No per-seat charge, usage-billed; Team and Enterprise only; not for ZDR, CMEK, or HIPAA configs
 Category: announcement
 Date: 2026-12-08
 URL: https://claude.com/resources/articles/claude-tag-generally-available-in-slack
 
 ## Workload Authorization Grant: an open standard for secure agent access
-- WAG is an OAuth-based open standard giving AI agents traceable identity and scoped access
-- Each agent gets its own short-lived credential, replacing shared API keys/service accounts
-- Supported in Claude Tag (public beta) and Claude Managed Agents (private beta)
+- WAG is an OAuth-based open standard giving each AI agent its own identity and scoped access; proposed IETF draft co-authored by Anthropic
+- Platform issues a short-lived credential; the system's authorization server exchanges it for an access token, replacing shared API keys
 - Datadog, PostHog, Defakto support it; Okta building; CVS Health using it
-- Proposed IETF draft co-authored by Anthropic, Defakto, Okta, OpenAI, Ping Identity
+- Public beta in Claude Tag, private beta in Claude Managed Agents
+- Enables per-agent traceability, least privilege, and independent revocation
 Category: announcement
 Date: 2026-12-08
 URL: https://claude.com/resources/articles/workload-authorization-grant
 
 ## Bringing QuickBooks Financial Platform into Claude
-- Intuit QuickBooks plugin and Intuit Accountant Suite plugin (beta, U.S.) for Claude
-- Read/write access to general ledger: categorize transactions, reconcile, manage bills, draft invoice reminders
-- Claude proposes changes; users approve before saving; changes linked to conversation
-- Accountants can manage multiple clients' books under firm standards
-- Available in U.S. on all Claude plans
-Category: feature update
+- Intuit's QuickBooks in Claude plugin and Intuit Accountant Suite plugin (beta), US only
+- Gives Claude read/write access to the general ledger: categorize transactions, reconcile, manage bills, draft overdue reminders
+- Users approve changes before saving; each change links to the proposing conversation
+- Accountant Suite manages all clients' books with firm standards
+- Intuit reports 85,000+ businesses used it and 120,000+ reconciliations
+Category: announcement
 Date: 2026-12-08
 URL: https://claude.com/resources/articles/intuit-quickbooks-in-claude
 
+## Our PRs doubled every 45 days. Here's how code review kept up.
+- Engineering post on keeping code review from bottlenecking as PRs doubled every ~45 days
+- Claude Approvals: deterministic checks and classifiers (risk, scope) decide who must approve; reapproval only when intent changes
+- Tuned against real outcomes (incidents, reverts); Code Review caught ~80% of real incidents in eval set
+- 96% of changes landed with one human or fewer; about a third with none where policy allows; reverts fell 4.9 to 1.6 per 1,000 changes
+- claude.ai median push-to-production fell from 21h to 8h
+Category: announcement
+Date: 2026-12-08
+URL: https://claude.dev/blog/our-prs-doubled-every-45-days/
+
+## Unhobbling agent harnesses
+- Lance Martin post on harness anti-patterns: prescriptive scaffolding added for older model weaknesses that now constrains newer models
+- Examples: verification rituals, per-step reviewers, mandatory sub-agents, tiny token budgets, "IMPORTANT/MUST" boosters
+- Benchmark costs: reviewer per tool call +89% cost, mandated sub-agent +55%, ritual +23%, no accuracy gain; 6k token budget resolved 41% vs 100% at 40k
+- Fixes: give goals, reasons, completion criteria; prefer general tools; use the effort parameter
+- Audit commands: /doctor prompt-audit and /claude-api harness-audit (~23% cost cut on planted anti-patterns)
+Category: announcement
+Date: 2026-12-08
+URL: https://claude.dev/blog/unhobbling-agent-harnesses/
+
 ## How Anthropic's engineers turn ideas into AI agents
-- Describes five-phase, 13-step process used by Anthropic forward deployed engineers to take enterprise agents to production
-- Phases: use case prioritization, discovery/design, build and evaluate, go-live sign-off, maintenance
-- Prototyping is quick; slow parts are system access, SME time, security/compliance review, so start them day one
-- Build evals from live production data snapshots; define acceptance criteria before build; run shadow mode
-- Shared agent platform and eval suite speed up later agents
+- Forward deployed engineering playbook: five phases, 13 steps from prioritization to maintenance for enterprise agents
+- Front-loads data access, environment setup, security review on day one; agree acceptance criteria before building
+- Evals built from live production snapshots; SMEs review output rather than write tests; held-out set prevents overfitting
+- "The build itself is rarely the long pole": access, scope, and sign-off take longer
+- Repeatable process and reusable components carry over to later agents
 Category: announcement
 Date: 2026-12-07
 URL: https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents
 
 ## Containing AI agents with honeytokens
-- Honeytokens are planted fake secrets that act as refusal strings; reading one aborts the model response
-- Open-source Rust implementation released, works with Claude Enterprise inference hooks; tokens customizable and rotatable
-- In replayed Siren eval sessions, would have stopped ~93% of sandbox escapes, no false positives in-scope
-- Low-cost layer alongside sandboxing; ineffective if agent never probes environment
+- Honeytokens are planted fake keys/secrets acting as refusal strings; when a model reads one, inference aborts the response
+- Paired with inference hooks that check prompts before inference to catch scope or sandbox escapes
+- Unlike traditional honeytokens, they halt the model on read rather than alert after use
+- Replay of 1,753 Siren sessions: would have stopped ~93% of sandbox escapes, no false positives in-scope
+- Open-source Rust implementation; Enterprise can define custom tokens; one layer, not a replacement for sandboxing
 Category: announcement
 Date: 2026-12-03
 URL: https://www.anthropic.com/research/honeytokens
-
-## Understanding the business value of Claude Code
-- Summarizes Anthropic-sponsored IDC study of four U.S. enterprises using Claude Code
-- Average 46.7% time savings (~18.7 hrs per developer per 40-hr week)
-- Faster feature delivery, more releases, quicker legacy onboarding, migrations 50%+ faster
-- IDC estimates ~$49.6M developer staff-time value per org per year (avg 1,063 developers)
-- Sponsored study, so validate against own metrics
-Category: announcement
-Date: 2026-12-03
-URL: https://claude.com/resources/articles/understanding-the-business-value-of-claude-code
-
-## New ways to build with Claude on AWS
-- Announced at AWS re:Invent: two new ways to run Claude on AWS
-- Claude Managed Agents for Amazon Bedrock in public preview
-- Claude via AWS AI Factories brings Opus, Sonnet, Haiku into customer data centers
-- Helps orgs with data residency/sovereignty needs use Claude on sensitive workloads
-Category: announcement
-Date: 2026-12-02
-URL: https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
-
-## Claude Managed Agents for Amazon Bedrock is now available in public preview
-- APIs for building and running long-running agents, infrastructure operated by AWS
-- Prompts, outputs, memory, session history stay within AWS; tools run in sandboxes in customer's AWS account
-- Encryption at rest, IAM policies, CloudTrail auditing; S3 files and MCP tools via AgentCore Gateway
-- No extra charge beyond standard Bedrock usage and AWS resources
-Category: feature update
-Date: 2026-12-02
-URL: https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock
-
-## Run Claude on premises via AWS AI Factories
-- Claude available in AWS AI Factories: dedicated deployment in customer's data center, built and operated by AWS
-- Runs on Amazon Bedrock on premises; inputs and outputs stay in customer environment
-- Customer supplies space, power, cooling; Opus, Sonnet, Haiku included (Fable access varies by geography)
-- Lets regulated industries and sovereign agencies use Claude without building own AI infrastructure
-Category: announcement
-Date: 2026-12-02
-URL: https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
-
-## Claude projects are now in beta on Team and Enterprise plans
-- Describe a job in one main chat; coordinator chat breaks it into parallel threads
-- Threads inherit project instructions; cloud threads use project memory
-- Older projects become "classic projects"; upgrading is optional and archives the original
-- Team orgs get it by default Dec 9 unless Owner opts out; Enterprise off until enabled; HIPAA-ready and ZDR setups unsupported
-- Consumes plan limits faster than single chats; pricing unchanged
-Category: feature update
-Date: 2026-11-30
-URL: https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise
