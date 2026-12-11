@@ -1,44 +1,44 @@
 [
   {
+    "title": "Claude Tag is now generally available in Slack",
+    "category": "feature update",
+    "date": "2026-12-08",
+    "summary": "Claude Tag is now generally available in Slack, letting teams @-mention Claude in threads or have it monitor channels to triage, investigate, and finish work. The GA adds personal account connection, group DMs, Slack Connect channels, Enterprise delegated admin, and a beta Claude Tag API, and Claude can decide from context when to join. It starts with no external access, admins choose connectors per channel, actions are logged under the member's name, and it is usage-billed on Team and Enterprise plans but not available for ZDR, CMEK, or HIPAA configurations.",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+  },
+  {
+    "title": "Work has a new rhythm with Claude Duet",
+    "category": "announcement",
+    "date": "2026-12-10",
+    "summary": "Claude Duet is a standalone work agent that monitors email, calendar, and tools, starts tasks unprompted, and drafts items for review. It has left research preview and is available with no waitlist to Pro, Max, Ultra, and Team plans in 150+ countries, running on Claude Opus 5.5 by default. It finishes more tasks on its own, asks for approval about a third less often, and coordinates with Claude Code sessions and projects, while still asking before payments or deletions.",
+    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+  },
+  {
+    "title": "Workload Authorization Grant: an open standard for secure agent access",
+    "category": "announcement",
+    "date": "2026-12-08",
+    "summary": "Workload Authorization Grant is an OAuth-based open standard, proposed as an IETF draft co-authored by Anthropic, that gives each AI agent its own traceable identity and scoped access. It is in public beta in Claude Tag and private beta in Claude Managed Agents, with agents presenting short-lived platform credentials to an authorization server for access tokens. It replaces shared API keys and service accounts with per-agent revocation and visibility, and is supported by Datadog, PostHog, and Defakto, with Okta building support.",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant"
+  },
+  {
+    "title": "Bringing QuickBooks Financial Platform into Claude",
+    "category": "feature update",
+    "date": "2026-12-08",
+    "summary": "Two plugins with Intuit, QuickBooks in Claude and Intuit Accountant Suite (beta), bring read and write general ledger access to Claude in the US on all plans, going beyond the old connector. Claude can categorize transactions, reconcile, manage bills, and draft overdue invoice reminders, proposing changes that users approve while the books stay in QuickBooks. Intuit reports 85,000+ businesses have used it and 120,000+ reconciliations.",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+  },
+  {
+    "title": "The political economy of multi-agent governance",
+    "category": "announcement",
+    "date": "2026-12-09",
+    "summary": "Anthropic research applies political economy concepts to teams of AI agents, finding that four of five classic collective failures appeared in internal multi-agent systems. Targeted written rules worked best, raising on-time urgent merges for Opus 5.5 from 20% to 100%, while monetary charges and peer sanctions often had little effect. The post argues that groups of agents fail in ways individuals do not and calls for a governance research agenda.",
+    "url": "https://www.anthropic.com/research/multi-agent-governance"
+  },
+  {
     "title": "Keep agents working while they wait for tools",
     "category": "feature update",
     "date": "2026-12-09",
     "summary": "Async tools are generally available in the Messages API and in public beta in Claude Managed Agents, so Claude no longer blocks while waiting for a tool result. The app signals that a result is coming and delivers it when ready, chosen per call, letting Claude keep working (for example, writing release notes while a 20-minute test suite runs). This requires Claude Opus 4.8 or newer, and on Bedrock, Google Cloud, and Foundry it is available only through the Messages API.",
     "url": "https://claude.com/resources/articles/async-tools"
-  },
-  {
-    "title": "Find and build on artifacts your coworkers share",
-    "category": "feature update",
-    "date": "2026-12-09",
-    "summary": "Explore is a beta page in the Claude web and desktop apps for finding and building on colleagues' artifacts, such as interactive dashboards and calculators. Team and Enterprise get a company-only Explore page (Enterprise is off by default until an owner enables it), and \"Make your own\" creates a private copy to modify while creators control sharing via \"Show on Explore.\" Copies may include the original's files and saved data, so users should check before sharing; Klaviyo reports 7,000+ artifacts this year.",
-    "url": "https://claude.com/resources/articles/explore-artifacts"
-  },
-  {
-    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-    "category": "feature update",
-    "date": "2026-12-09",
-    "summary": "Enterprise organizations can apply existing Microsoft Purview sensitivity labels to Claude use, and owners can block labels in the Microsoft 365 connector and in Claude for Excel, PowerPoint, Word, and Outlook. A beta of file checks via inference hooks lets an organization's own data security tools allow or deny attached files, and denied files are neither stored nor sent. Compliance API Activity Feed upload events can include label IDs for SIEM alerting, but coverage is partial, so the documentation's limitations should be checked.",
-    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
-  },
-  {
-    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
-    "category": "announcement",
-    "date": "2026-12-08",
-    "summary": "An engineering post explains how code review avoided becoming a bottleneck as PRs doubled roughly every 45 days. Claude Approvals uses deterministic checks and risk and scope classifiers to decide who must approve, requiring reapproval only when intent changes, and was tuned against real incidents and reverts. Results include 96% of changes landing with one human or fewer, reverts falling from 4.9 to 1.6 per 1,000 changes, and the claude.ai median push-to-production time dropping from 21 hours to 8.",
-    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
-  },
-  {
-    "title": "Unhobbling agent harnesses",
-    "category": "announcement",
-    "date": "2026-12-08",
-    "summary": "A Lance Martin post argues that prescriptive harness scaffolding added for older model weaknesses now constrains newer models, citing anti-patterns such as verification rituals, per-step reviewers, mandatory sub-agents, tiny token budgets, and IMPORTANT/MUST boosters. Benchmarks show a per-tool-call reviewer added 89% to cost and a mandated sub-agent 55% with no accuracy gain, while a 6k token budget resolved 41% of cases versus 100% at 40k. Suggested fixes are to give goals, reasons, and completion criteria, prefer general tools, and use the effort parameter, and the /doctor prompt-audit and /claude-api harness-audit commands cut cost about 23% on planted anti-patterns.",
-    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
-  },
-  {
-    "title": "How Anthropic's engineers turn ideas into AI agents",
-    "category": "announcement",
-    "date": "2026-12-07",
-    "summary": "Anthropic's forward deployed engineering playbook lays out five phases and 13 steps, from prioritization to maintenance, for building enterprise agents. It front-loads data access, environment setup, and security review on day one, agrees on acceptance criteria before building, and builds evals from live production snapshots with SMEs reviewing output and a held-out set to prevent overfitting. The post notes that the build is rarely the long pole, since access, scope, and sign-off take longer, and that the repeatable process and reusable components carry over to later agents.",
-    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
   }
 ]
