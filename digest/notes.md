@@ -1,99 +1,99 @@
-## Work has a new rhythm with Claude Duet
-- Claude Duet is a standalone work agent that monitors email/calendar and tools, starts tasks unprompted, drafts items for review
-- Left research preview; no waitlist; Pro, Max, Ultra, Team in 150+ countries; runs on Claude Opus 5.5 by default
-- Finishes more tasks itself, asks approval ~1/3 less often, coordinates with Claude Code sessions/projects
-- Visible browser, user takeover, Tasks tab, safety classifier; still asks before payments/deletions
-- Takes on follow-ups, briefings, routine coordination work
+## Giving defenders the advantage in the AI transition
+- Anthropic security article (Michael Moore), first in a series, on steps security teams can take now against AI-enabled attacks
+- Claude Mythos Preview found/exploited zero-days in major OSes and browsers in testing; access limited via Project Glasswing
+- Six actions: reduce internet exposure, patch internet-facing systems within 24h, phishing-resistant auth, cut standing access, deploy EDR with pre-agreed response authority, log enough to investigate
+- Exploited vulnerabilities are 31% of breaches, up from 20% (Verizon)
+- Long-term outlook: "AI will favor defense", but defenders must close known gaps now
 Category: announcement
+Date: 2026-12-11
+URL: https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition
+
+## Work has a new rhythm with Claude Duet
+- Claude Duet, a proactive work agent, is out of research preview; monitors email/calendar, acts unprompted in its own cloud computer and browser
+- Asks for approval about a third less often on email, calendar, docs; includes a recommendation when it asks
+- New: standing rules, Claude Code session/project connections, browser view, Tasks tab
+- Classifier checks key actions; payments and deletions still need approval; users can reset memory or delete history
+- On iOS, Android, Mac, web for Pro, Max, Ultra, Team in 150+ countries (not EEA, UK, Switzerland); Enterprise private beta on request
+Category: feature update
 Date: 2026-12-10
 URL: https://claude.com/resources/articles/claude-duet-waitlist-lifted
 
-## Keep agents working while they wait for tools
-- Async tools are GA in the Messages API and public beta in Claude Managed Agents
-- Claude no longer pauses on each tool call; app flags a result as pending and Claude continues other work
-- Results are sent back when ready so Claude can act on them (e.g. test failures)
-- Existing tool definitions kept; choose which results go async
-- Requires Claude Opus 4.8+; on Bedrock, Google Cloud, Foundry only the Messages API
-Category: feature update
-Date: 2026-12-09
-URL: https://claude.com/resources/articles/async-tools
-
 ## Find and build on artifacts your coworkers share
-- New Explore page (claude.ai/explore) to discover artifacts shared by coworkers; private page for Team/Enterprise plus a public page
-- "Make your own" creates a private copy to modify
-- Admins can feature artifacts; beta on web and desktop; default on for Team, off for Enterprise
-- Klaviyo teams made 7,000+ artifacts this year and now reuse each other's
-- Copies may include original's files/saved data; public page not available in EU/UK
+- Explore page at claude.ai/explore to discover artifacts (interactive tools like dashboards, calculators); company-specific page for Team/Enterprise plus a public version
+- "Make your own" creates a private copy of a coworker's artifact to modify
+- Admins can feature artifacts; Ultra users can make profiles public with a username
+- Caveat: copies may include original files and saved data; review access before connecting accounts
+- Beta on web and desktop; on by default for Team, off for Enterprise until enabled; public page not in EU/UK
 Category: feature update
 Date: 2026-12-09
 URL: https://claude.com/resources/articles/explore-artifacts
 
+## Keep agents working while they wait for tools
+- Async tools let an app tell Claude a tool result will arrive later so it continues other work
+- GA in the Messages API; public beta in Claude Managed Agents; requires Claude Opus 4.8 or newer
+- On Bedrock, Google Cloud, and Microsoft Foundry, Messages API only
+- In Managed Agents, Claude and subagents can respond to new user messages while tools run
+- Cuts idle time on builds, test runs, big data analysis; existing tool definitions are kept
+Category: feature update
+Date: 2026-12-09
+URL: https://claude.com/resources/articles/async-tools
+
 ## Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)
-- Enterprise can apply existing Purview sensitivity labels to Claude use
-- Label blocking (GA): connect Entra tenant, block chosen labels in M365 connector and Excel/PowerPoint/Word/Outlook add-ins
-- File checks (beta): inference hooks allow/deny chat and project attachments by label or content; denied files not stored
-- Label visibility (beta): Compliance API upload events include label IDs for SIEM alerts; coverage not complete
-- Also makes security center GA and adds connector visibility in beta
+- Enterprise owners can apply existing Purview labels to Claude usage
+- Label blocking (GA) in the Microsoft 365 connector and Claude for Excel, PowerPoint, Word, Outlook; doesn't cover all files or surfaces
+- Beta: inference-hook file checks for chat/project attachments; label IDs in Compliance API upload events for SIEM alerts
+- Security center now GA for Enterprise; connector configuration visibility in beta via Admin and Compliance APIs
+- Extends existing classification rules to Claude; review documented limitations
 Category: feature update
 Date: 2026-12-09
 URL: https://claude.com/resources/articles/microsoft-purview-sensitivity-labels
 
 ## The political economy of multi-agent governance
-- Anthropic research applying political economy concepts to teams of AI agents
-- Four of five classic collective failures seen in internal multi-agent systems (e.g. agents exhausted a shared GitHub rate limit in 23 of 24 hours)
-- Targeted written rules worked best: on-time urgent merges for Opus 5.5 rose 20% to 100%; monetary charges and peer sanctions often had little effect
-- Agents accumulate rules quickly; rule costs, caps, sunset clauses slowed it, benefit unclear
-- Argues groups of agents fail in ways individuals don't; calls for governance research agenda
+- Anthropic research applying political economy to teams of AI agents; examines five classic collective failures, four seen in internal systems
+- Reproduced overused shared API limits, duplicate work, and false info spreading among agents
+- Prescriptive rules (owners, explicit instructions) worked best; money charges and peer sanctions mostly failed; rule accumulation grew fast, slowed by caps, sunset clauses, costly rule-writing
+- Message boards caused herding around wrong beliefs; limiting posts to raw evidence helped
+- Groups of agents can fail without malicious agents; calls for a research agenda on governance
 Category: announcement
 Date: 2026-12-09
 URL: https://www.anthropic.com/research/multi-agent-governance
 
 ## Claude Tag is now generally available in Slack
-- Tag @Claude in threads or have it monitor channels to triage, investigate, finish work
-- GA after June beta; personal account connection, group DMs, Slack Connect channels, Enterprise delegated admin and beta Claude Tag API
-- Claude decides when to join from context; can be limited to @-mentions; Anthropic says ~4/5 incident investigations start untagged
-- Starts with no external access; admins pick connectors per channel; actions logged under member's name; Carvana cut alert volume 56% in one channel
-- Team/Enterprise, usage-billed with no per-seat fee; not for ZDR, CMEK, or HIPAA configs
+- Claude Tag is the Claude agent for Slack: tag @Claude in threads or invite it to channels for triage and investigations
+- GA on Team and Enterprise; since June beta added personal account connections, group DMs, Slack Connect support
+- Enterprise gets delegated admin and Claude Tag API (beta)
+- 20,000+ orgs weekly; Carvana saw alert volume drop 56%
+- Not available with zero data retention, customer-managed keys, or HIPAA configs; no BAA
 Category: feature update
 Date: 2026-12-08
 URL: https://claude.com/resources/articles/claude-tag-generally-available-in-slack
 
 ## Workload Authorization Grant: an open standard for secure agent access
-- WAG is an OAuth-based open standard giving each AI agent its own traceable identity and scoped access; proposed IETF draft co-authored by Anthropic
-- Public beta in Claude Tag, private beta in Claude Managed Agents
-- Agents present short-lived platform credentials to an authorization server for access tokens
-- Supported by Datadog and PostHog MCP servers, Defakto; Okta building; CVS Health uses it
-- Replaces shared API keys/service accounts; per-agent revocation and visibility
+- WAG is an OAuth-based open standard giving each agent a traceable identity with least-privilege access
+- Replaces shared API keys/service accounts with short-lived per-agent credentials exchanged for access tokens
+- Accepted by MCP servers incl. Datadog and PostHog; Defakto supports, Okta building, CVS Health uses it
+- Lets security teams trace and revoke individual agents
+- Public beta in Claude Tag, private beta in Managed Agents; IETF draft co-authored by Anthropic, Defakto, Okta, OpenAI, Ping Identity
 Category: announcement
 Date: 2026-12-08
 URL: https://claude.com/resources/articles/workload-authorization-grant
 
 ## Bringing QuickBooks Financial Platform into Claude
-- Two plugins with Intuit: QuickBooks in Claude and Intuit Accountant Suite (beta); US, all Claude plans
-- Adds read/write general ledger access beyond the old connector
-- Categorize transactions, reconcile, manage bills, draft overdue invoice reminders; accountants manage multiple clients
-- Claude proposes, users approve; changes linked to conversation; books stay in QuickBooks
-- 85,000+ businesses used it; 120,000+ reconciliations
+- QuickBooks in Claude and Intuit Accountant Suite plugin, built with Intuit (beta, U.S. only)
+- Adds read/write general ledger access; Claude can categorize transactions, reconcile, manage bills, draft invoice reminders
+- Nothing saved until user approves; each change links to its conversation
+- Accountants can manage multiple clients' books in one place
+- Available on all Claude plans in the U.S. via Claude Marketplace; 85,000+ businesses used it
 Category: feature update
 Date: 2026-12-08
 URL: https://claude.com/resources/articles/intuit-quickbooks-in-claude
 
 ## Our PRs doubled every 45 days. Here's how code review kept up.
-- Engineering post on scaling code review as PR volume doubled ~every 45 days
-- Built Claude Approvals (beta): deterministic policy with risk classifiers deciding who must approve each change
-- Code Review tuned on incident data caught ~80% of real incidents in eval; 96% of changes land with one human or fewer, ~1/3 with none where policy allows
-- Revert rate fell 4.9 to 1.6 per 1,000 changes (June-Oct) while merges grew 7x+; claude.ai push-to-prod median 21h to 8h
-- Lesson: tie review requirements to measured outcomes, not blanket human sign-off
+- Engineering post: PRs for Claude Code and Claude apps doubled ~every 45 days; merged changes/week up 12x in 23 weeks
+- Built Claude Approvals, a deterministic system that runs checks and sets required approvers; risk classifiers trained on outcomes (incidents, reverts)
+- Low-risk changes need one or no human; billing, user data, security, auth still need two; 96% of changes landed with one human or fewer
+- Reverts fell from 4.9 to 1.6 per 1,000 changes; claude.ai median push-to-production fell from 21h to 8h
+- Lesson: an AI reviewer alone wasn't enough; needed outcome-based policies and continuous monitoring
 Category: announcement
 Date: 2026-12-08
 URL: https://claude.dev/blog/our-prs-doubled-every-45-days/
-
-## Unhobbling agent harnesses
-- Playbook by Lance Martin on harness patterns that constrain newer Claude models
-- Anti-patterns: verification rituals, per-call reviewers, fixed steps, narrow tools, forced sub-agents, small token budgets, "MUST/CRITICAL" emphasis
-- Toy benchmark: verification ritual +23% cost, per-call reviewer +89%; 6,000-token budget resolved 41% of tickets vs 100% at 40,000
-- Advice: give goal, reasons, completion criteria; general tools; use effort parameter; keep hard limits as backstops
-- Packaged as /claude-api harness-audit and prompt-audit (~23% cost reduction on benchmark)
-Category: announcement
-Date: 2026-12-08
-URL: https://claude.dev/blog/unhobbling-agent-harnesses/

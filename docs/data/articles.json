@@ -1,5 +1,33 @@
 [
   {
+    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+    "category": "feature update",
+    "date": "2026-12-09",
+    "summary": "Enterprise owners can now apply existing Microsoft Purview sensitivity labels to Claude usage, extending their current classification rules to Claude. Label blocking is generally available in the Microsoft 365 connector and Claude for Excel, PowerPoint, Word, and Outlook, and the security center is now GA for Enterprise, while inference-hook file checks and label IDs in Compliance API upload events are in beta. Label blocking does not cover all files or surfaces, so the documented limitations should be reviewed.",
+    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+  },
+  {
+    "title": "Find and build on artifacts your coworkers share",
+    "category": "feature update",
+    "date": "2026-12-09",
+    "summary": "A new Explore page at claude.ai/explore lets users discover artifacts, which are interactive tools such as dashboards and calculators, with a company-specific page for Team and Enterprise plus a public version. Users can click 'Make your own' to create a private copy of a coworker's artifact to modify, and admins can feature artifacts. The feature is in beta on web and desktop, on by default for Team and off for Enterprise until enabled, and copies may include original files and saved data, so access should be reviewed before connecting accounts.",
+    "url": "https://claude.com/resources/articles/explore-artifacts"
+  },
+  {
+    "title": "Giving defenders the advantage in the AI transition",
+    "category": "announcement",
+    "date": "2026-12-11",
+    "summary": "This first post in an Anthropic security series lays out steps security teams can take now against AI-enabled attacks, citing Claude Mythos Preview finding and exploiting zero-days in major operating systems and browsers during testing, with access limited via Project Glasswing. The six recommended actions are reducing internet exposure, patching internet-facing systems within 24 hours, adopting phishing-resistant authentication, cutting standing access, deploying EDR with pre-agreed response authority, and logging enough to investigate. Verizon reports exploited vulnerabilities now account for 31% of breaches, up from 20%, so known gaps need closing even though AI is expected to favor defense in the long run.",
+    "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+  },
+  {
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+    "category": "announcement",
+    "date": "2026-12-08",
+    "summary": "An engineering post describes how code review scaled as PRs for Claude Code and Claude apps doubled roughly every 45 days and merged changes per week rose 12x in 23 weeks. Claude Approvals, a deterministic system, runs checks and sets required approvers using risk classifiers trained on incidents and reverts, so low-risk changes need one or no human while billing, user data, security, and auth still need two. Reverts fell from 4.9 to 1.6 per 1,000 changes and claude.ai's median push-to-production time dropped from 21 to 8 hours, showing that an AI reviewer alone was not enough without outcome-based policies and continuous monitoring.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+  },
+  {
     "title": "Claude Tag is now generally available in Slack",
     "category": "feature update",
     "date": "2026-12-08",
@@ -12,33 +40,5 @@
     "date": "2026-12-10",
     "summary": "Claude Duet is a standalone work agent that monitors email, calendar, and tools, starts tasks unprompted, and drafts items for review. It has left research preview and is available with no waitlist to Pro, Max, Ultra, and Team plans in 150+ countries, running on Claude Opus 5.5 by default. It finishes more tasks on its own, asks for approval about a third less often, and coordinates with Claude Code sessions and projects, while still asking before payments or deletions.",
     "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
-  },
-  {
-    "title": "Workload Authorization Grant: an open standard for secure agent access",
-    "category": "announcement",
-    "date": "2026-12-08",
-    "summary": "Workload Authorization Grant is an OAuth-based open standard, proposed as an IETF draft co-authored by Anthropic, that gives each AI agent its own traceable identity and scoped access. It is in public beta in Claude Tag and private beta in Claude Managed Agents, with agents presenting short-lived platform credentials to an authorization server for access tokens. It replaces shared API keys and service accounts with per-agent revocation and visibility, and is supported by Datadog, PostHog, and Defakto, with Okta building support.",
-    "url": "https://claude.com/resources/articles/workload-authorization-grant"
-  },
-  {
-    "title": "Bringing QuickBooks Financial Platform into Claude",
-    "category": "feature update",
-    "date": "2026-12-08",
-    "summary": "Two plugins with Intuit, QuickBooks in Claude and Intuit Accountant Suite (beta), bring read and write general ledger access to Claude in the US on all plans, going beyond the old connector. Claude can categorize transactions, reconcile, manage bills, and draft overdue invoice reminders, proposing changes that users approve while the books stay in QuickBooks. Intuit reports 85,000+ businesses have used it and 120,000+ reconciliations.",
-    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
-  },
-  {
-    "title": "The political economy of multi-agent governance",
-    "category": "announcement",
-    "date": "2026-12-09",
-    "summary": "Anthropic research applies political economy concepts to teams of AI agents, finding that four of five classic collective failures appeared in internal multi-agent systems. Targeted written rules worked best, raising on-time urgent merges for Opus 5.5 from 20% to 100%, while monetary charges and peer sanctions often had little effect. The post argues that groups of agents fail in ways individuals do not and calls for a governance research agenda.",
-    "url": "https://www.anthropic.com/research/multi-agent-governance"
-  },
-  {
-    "title": "Keep agents working while they wait for tools",
-    "category": "feature update",
-    "date": "2026-12-09",
-    "summary": "Async tools are generally available in the Messages API and in public beta in Claude Managed Agents, so Claude no longer blocks while waiting for a tool result. The app signals that a result is coming and delivers it when ready, chosen per call, letting Claude keep working (for example, writing release notes while a 20-minute test suite runs). This requires Claude Opus 4.8 or newer, and on Bedrock, Google Cloud, and Foundry it is available only through the Messages API.",
-    "url": "https://claude.com/resources/articles/async-tools"
   }
 ]
