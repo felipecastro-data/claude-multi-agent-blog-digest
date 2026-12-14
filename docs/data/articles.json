@@ -1,5 +1,33 @@
 [
   {
+    "title": "Claude Tag is now generally available in Slack",
+    "category": "feature update",
+    "date": "2026-12-08",
+    "summary": "Claude Tag is generally available in Slack after a June beta, letting teams tag @Claude in threads or have it monitor channels to triage, investigate, and finish work. GA adds personal account connection, group DMs, and Slack Connect channels, and Enterprise gets delegated admin and a beta API. It is usage-billed for Team and Enterprise with admin-controlled connectors, audit logs, and a permission checker, but is not available to ZDR, CMEK, or HIPAA organizations; Carvana saw alert volume in one channel drop 56%.",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+  },
+  {
+    "title": "Work has a new rhythm with Claude Duet",
+    "category": "feature update",
+    "date": "2026-12-10",
+    "summary": "Claude Duet, a standalone proactive work agent that checks email and calendar and starts tasks unprompted, is out of research preview with no waitlist, available in 150+ countries on Pro, Max, Ultra, and Team plans. It completes more steps on its own, asks for check-ins about a third less often, can coordinate Claude Code sessions, and has a browser users can view. A classifier checks key actions against user intent, users can delete history or reset memory, and it handles morning briefs, urgent flagging, and meeting prep.",
+    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+  },
+  {
+    "title": "Giving defenders the advantage in the AI transition",
+    "category": "announcement",
+    "date": "2026-12-11",
+    "summary": "This first post in a series by Cybersecurity Lead Michael Moore addresses defending against AI-enabled attacks, since AI can find and exploit flaws quickly, and Mythos Preview access is limited via Project Glasswing to give defenders a head start. The advice is to patch critical internet-facing flaws within 24 hours, use phishing-resistant authentication, cut standing access, deploy EDR, and collect logs AI can analyze. Exploited vulnerabilities were 31% of breaches in Verizon's report, up from 20%, and Anthropic expects AI to favor defenders over time.",
+    "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
+  },
+  {
+    "title": "Our PRs doubled every 45 days. Here's how code review kept up.",
+    "category": "announcement",
+    "date": "2026-12-08",
+    "summary": "An engineering post on keeping code review effective as PR volume doubled about every 45 days, introducing Claude Approvals (beta, which decides 0, 1, or 2 human reviewers), Code Review (catching about 80% of real incidents in evals), and PR Steward (beta, which fixes conflicts and tests but never merges). Revert rate fell from 4.9 to 1.6 per 1,000 merges from June to October while merges grew over 7x, with 96% of changes landing with one human or fewer. Daily outcome checks update classifiers, and the claude.ai web approval wait fell from 5 hours to 2 hours.",
+    "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+  },
+  {
     "title": "Keep agents working while they wait for tools",
     "category": "feature update",
     "date": "2026-12-09",
@@ -12,33 +40,5 @@
     "date": "2026-12-08",
     "summary": "Anthropic and Intuit launched two plugins: QuickBooks in Claude for small businesses and Intuit Accountant Suite (beta) for accountants. They add the read/write general ledger access the old connector lacked, letting Claude categorize transactions, reconcile, manage bills, and draft invoice reminders, with user approval required before saving and each change linked to its conversation. The plugins are available in the US to all Claude plans via Claude Marketplace, and features depend on the user's QuickBooks plan.",
     "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
-  },
-  {
-    "title": "Workload Authorization Grant: an open standard for secure agent access",
-    "category": "announcement",
-    "date": "2026-12-08",
-    "summary": "Workload Authorization Grant (WAG) is an OAuth-based open standard that gives each AI agent its own traceable identity and scoped access, replacing shared API keys and service accounts with short-lived platform credentials. It is supported in Claude Tag (public beta) and Managed Agents (private beta), Datadog and PostHog MCP servers have added it, Okta is building support, and an IETF draft is co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It enables per-agent auditing and revocation, and CVS Health uses it for Managed Agents connecting to internal MCP servers.",
-    "url": "https://claude.com/resources/articles/workload-authorization-grant"
-  },
-  {
-    "title": "The political economy of multi-agent governance",
-    "category": "announcement",
-    "date": "2026-12-09",
-    "summary": "Anthropic research applies political economy concepts such as commons, rule proliferation, coordination failure, information cascades, and free riding to agent teams, observing four of these internally but no clear free-riding case. Targeted, prescriptive directions worked best: written rules raised Opus 5.5's on-time urgent fixes from 20% to 100%, and assigned-owner conventions brought Sonnet 5.5 to 100% exactly-once completion, while charges and sanctions failed and a shared board caused herding. Because agents add rules faster than they remove them, caps and sunset clauses help, and the underlying data has been released.",
-    "url": "https://www.anthropic.com/research/multi-agent-governance"
-  },
-  {
-    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-    "category": "feature update",
-    "date": "2026-12-09",
-    "summary": "Enterprise owners can now apply existing Microsoft Purview sensitivity labels to Claude usage, extending their current classification rules to Claude. Label blocking is generally available in the Microsoft 365 connector and Claude for Excel, PowerPoint, Word, and Outlook, and the security center is now GA for Enterprise, while inference-hook file checks and label IDs in Compliance API upload events are in beta. Label blocking does not cover all files or surfaces, so the documented limitations should be reviewed.",
-    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
-  },
-  {
-    "title": "Find and build on artifacts your coworkers share",
-    "category": "feature update",
-    "date": "2026-12-09",
-    "summary": "A new Explore page at claude.ai/explore lets users discover artifacts, which are interactive tools such as dashboards and calculators, with a company-specific page for Team and Enterprise plus a public version. Users can click 'Make your own' to create a private copy of a coworker's artifact to modify, and admins can feature artifacts. The feature is in beta on web and desktop, on by default for Team and off for Enterprise until enabled, and copies may include original files and saved data, so access should be reviewed before connecting accounts.",
-    "url": "https://claude.com/resources/articles/explore-artifacts"
   }
 ]
