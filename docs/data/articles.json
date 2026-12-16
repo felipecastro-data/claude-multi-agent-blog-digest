@@ -1,44 +1,44 @@
 [
   {
-    "title": "Introducing a model router for Claude Enterprise",
+    "title": "Making Claude Science easier to use and share",
     "category": "feature update",
-    "date": "2026-12-14",
-    "summary": "A beta \"Auto\" model router for Claude Enterprise picks the model and effort level for each chat, routing simple tasks to Haiku 5.5, everyday work to Sonnet 5.5, and complex or high-stakes work to Opus 5.5. Admins opt in, Auto becomes the default in the model picker, and Anthropic testing found cost roughly neutral, with a new Analytics page tracking usage and spend. It is unavailable for Efficient mode, ZDR, HIPAA-ready, or customer-managed key organizations.",
-    "url": "https://claude.com/resources/articles/auto-model-router"
+    "date": "2026-12-15",
+    "summary": "Claude Science, a beta research tool included on paid plans at no extra cost, moves from a standalone app into Claude on web and desktop. It searches scientific databases, runs long analyses and GPU jobs, and makes reproducible figures that include their code, and Team and Enterprise members can share work with colleagues. The standalone app remains available until Dec 16, 2026 for Pro, Max, Ultra, and Team or Jan 8, 2027 for Enterprise, and existing work must be moved manually.",
+    "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
   },
   {
-    "title": "Explore and build on artifacts your coworkers share",
+    "title": "Bringing Salesforce into Claude",
+    "category": "feature update",
+    "date": "2026-12-15",
+    "summary": "A plugin built with Salesforce brings accounts, opportunities, and pipeline into Claude under existing Salesforce permissions, with 37 skills for account executives and Salesforce and Slack connectors. It is generally available on Team and Enterprise and supports workflows such as morning briefs, call prep, deal scoring, close plans, follow-ups, and pipeline dashboards. Writes to Salesforce happen only after seller approval, and Salesforce remains the system of record.",
+    "url": "https://claude.com/resources/articles/salesforce-in-claude"
+  },
+  {
+    "title": "Keep agents working while they wait for tools",
     "category": "feature update",
     "date": "2026-12-09",
-    "summary": "A beta Explore page on web and desktop lets people find and reuse shared Claude artifacts such as dashboards and calculators. Team and Enterprise get their own Explore page, and \"Make your own\" creates a private editable copy while admins can feature artifacts. It is on by default for Team and off for Enterprise, and copies may include original files and data the copier can see, so users should check before sharing.",
-    "url": "https://claude.com/resources/articles/explore-artifacts"
+    "summary": "Async tools are generally available in the Messages API and in Claude Managed Agents (public beta), letting apps tell Claude that a tool result is coming later so it can keep working instead of blocking. For example, Claude can write release notes while a 20-minute test suite runs and then review the failures. The feature requires Claude Opus 4.8 or newer, and availability varies by platform.",
+    "url": "https://claude.com/resources/articles/async-tools"
   },
   {
-    "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
-    "category": "feature update",
-    "date": "2026-12-09",
-    "summary": "Microsoft Purview sensitivity labels now apply to Claude use in Claude Enterprise, and owners can block labels in the M365 connector and in Claude for Excel, PowerPoint, Word, and Outlook. A beta inference-hook file check allows or denies chat and project attachments, with denied files not stored, and the Compliance API adds label IDs to upload events for SIEM alerting. Coverage depends on the labels Microsoft reports, so not all files or surfaces are covered.",
-    "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+    "title": "Work has a new rhythm with Claude Duet",
+    "category": "announcement",
+    "date": "2026-12-10",
+    "summary": "Claude Duet, a standalone AI work agent that monitors email, calendar, and other tools and can start tasks unprompted, is out of research preview with the waitlist lifted in 150+ countries on Pro, Max, Ultra, and Team. It completes more steps itself, needs about a third fewer check-ins, works with Claude Code, and runs its own cloud browser. A classifier checks key actions, payments and deletions require approval, and users can delete history or reset memory.",
+    "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
   },
   {
-    "title": "Make your own phone widgets with Claude",
-    "category": "feature update",
-    "date": "2026-12-14",
-    "summary": "Claude can now build custom Home Screen widgets on iPhone, iPad, and Android in beta for Pro, Max, and Ultra plans. Users describe the widget, which pulls data from one connected app and refreshes about every 15 to 60 minutes. It requires iOS 26.4+ or Android 12+, has no sharing yet, does not support most health and finance connectors, and counts toward plan usage limits.",
-    "url": "https://claude.com/resources/articles/make-widgets"
+    "title": "Giving defenders the advantage in the AI transition",
+    "category": "announcement",
+    "date": "2026-12-11",
+    "summary": "The first in a series by Anthropic cybersecurity lead Michael Moore on defending against AI-enabled attacks, it notes that Claude Mythos Preview found zero-days in every major OS and browser during prerelease testing, with access limited to give defenders a head start. It recommends reducing internet exposure, patching internet-facing systems within 24 hours, using phishing-resistant auth, cutting standing access, deploying EDR, and collecting AI-analyzable logs. It cites Verizon data showing exploited vulnerabilities at 31% of breaches, up from 20%, and argues that AI will favor defense in the long term.",
+    "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
   },
   {
-    "title": "Introducing the reseller program for the Claude Partner Network",
+    "title": "Don't let infrastructure slow down your agent build",
     "category": "announcement",
     "date": "2026-12-14",
-    "summary": "A reseller program in the Claude Partner Network lets resellers sell Claude and manage the commercial relationship, launching in Japan and Korea with nine initial partners. Customers get local currency and one contract and invoice, and Claude can also be resold via Amazon Bedrock. Partners get training, Partner Academy certification, and technical support, backed by $100M committed to partner enablement, with more partners and countries planned for coming months.",
-    "url": "https://claude.com/resources/articles/introducing-reseller-program"
-  },
-  {
-    "title": "The political economy of multi-agent governance",
-    "category": "announcement",
-    "date": "2026-12-09",
-    "summary": "Anthropic research applies political economy to groups of AI agents, examining five collective failures: resource overuse, rule proliferation, coordination failure, information cascades, and free riding. Clear prescriptive rules worked best, raising urgent on-time merges from 20% to 100% with Opus 5.5, while fees and peer sanctions mostly failed. Shared message boards caused herding, limiting posts to private signals helped, and the data has been released with a call for a broader research agenda.",
-    "url": "https://www.anthropic.com/research/multi-agent-governance"
+    "summary": "A best-practices article on the infrastructure needed to get enterprise agents into production, noting that 14 of 15 forward deployed engineers said required infrastructure was not ready at project start. It recommends a seven-part stack: backend API access, test case schema and data intake, an MCP gateway, an agent runtime, observability, an eval harness, and release CI/CD. Delays usually come from dependencies on other teams, so teams should request data access, APIs, and expert test cases in week one, while prototypes, tool-less single calls, and static-document agents can skip the full stack.",
+    "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
   }
 ]
