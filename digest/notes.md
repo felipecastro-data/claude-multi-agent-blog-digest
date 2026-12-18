@@ -1,99 +1,99 @@
+## Morgan Stanley works with Claude to investigate financial differences and help fund administration
+- Morgan Stanley built Claude-powered agents for finance and fund administration
+- Agents trace info across systems and investigate mismatched records ("breaks")
+- Controllers' agent processed 18,000 breaks in first month; built in under 5 months on Sonnet 4.6, moving to Opus 5.5
+- Fund Services embedding agents across reconciliations, NAV, investor servicing, reporting, tax
+- Professionals remain accountable for oversight and controls
+Category: announcement
+Date: 2026-12-18
+URL: https://claude.com/resources/articles/morgan-stanley-works-with-claude
+
+## How to evaluate new models: four best practices from six teams
+- Guide from Optiver, Rogo, Deloitte, Walleye, Factory, Box on evaluating new Claude models
+- Build evals from real work, graded by domain experts, not public benchmarks
+- Test every effort setting; score latency, cost, consistency alongside accuracy
+- Opus 5.5 at medium effort roughly matched Opus 5 at extra-high with about half the reasoning budget; Factory made medium default
+- Retire tasks every model passes; re-test with each new model
+Category: announcement
+Date: 2026-12-17
+URL: https://claude.com/resources/articles/how-teams-evaluate-new-models
+
+## Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
+- Enterprise Frontier Safeguards (EFS) ZDR in public beta, now extendable to a company's own customers
+- Previously covered only internal use
+- Available on Claude Platform, AWS, Amazon Bedrock, Google Cloud; Microsoft Foundry coming soon
+- New cross-request misuse-pattern monitoring plus per-customer User Profiles for restriction
+- Lets regulated customers (banking, legal) use frontier models without data stored by Anthropic or cloud provider
+Category: feature update
+Date: 2026-12-17
+URL: https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards
+
+## How T-Mobile uses Claude to reimagine the customer experience
+- Customer story: T-Mobile (140M+ customers) uses Claude across engineering
+- Uses Claude Code and in-house NexCode platform; MIRA (Claude-powered) investigates customer issues and proposes fixes
+- NexCode doubled T-Life feature delivery speed and release cadence; screen/analytics dev ~3 days to ~1
+- MIRA cut root-cause time by over half for straightforward API failures
+- Engineers still review all AI code and fixes; security/governance reviews completed
+Category: announcement
+Date: 2026-12-17
+URL: https://claude.com/resources/articles/how-t-mobile-uses-claude
+
+## Talk instead of type with Claude in more apps and languages
+- Voice and dictation expanded across apps, languages, and tasks
+- Quick write (beta) on desktop (Mac/Windows/Linux) dictates into most apps; not on Team/Enterprise yet
+- Dictation now 60 languages (from 23); voice mode 50 (from 15)
+- Live translation (beta) on iPhone/Android for two-person conversations
+- Voice mode can build slides or update spreadsheets
+Category: feature update
+Date: 2026-12-17
+URL: https://claude.com/resources/articles/talk-instead-of-type
+
+## The path to an AI-native SDLC: where and how to start
+- Anthropic guide on beginning an AI-native software development lifecycle
+- Prerequisites: weekly Claude Code use, agent access to codebase/tickets, telemetry, one-command tests, limited permissions, named owner
+- Three steps: pick speed and quality metrics plus risk tiers; map idea-to-production; fix longest-wait bottleneck with one team (shadow mode first)
+- Updated with Claude Ship and Claude Security, maturity levels, review policies, legacy/monorepo guidance
+- AI shifts backlog to review and release; rollout should be incremental
+Category: announcement
+Date: 2026-12-17
+URL: https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start
+
 ## How the Claude Code team uses Artifacts
-- Claude Code team explains how they use artifacts (docs, dashboards, prototypes, small tools).
-- Ephemeral artifacts serve short-term needs (meeting briefs) and are discarded.
-- Living artifacts (trackers, dashboards) stay current via live connector data, stored data (100MB default cap), and scheduled tasks; each update is a new version at the same URL.
-- Worthwhile parts of ephemeral work (prompt, layout) get saved; one became a reusable skill.
-- Asking how long an artifact stays relevant avoids stale, unowned dashboards.
+- Best-practices post on how the Claude Code team uses Artifacts (docs, dashboards, prototypes, tools)
+- Distinguishes ephemeral vs living artifacts; test is how long it stays relevant
+- Living artifacts get an owner or scheduled cloud task; same URL on update, connectors pull live data, 100MB default storage cap
+- Save prompts/layouts of ephemeral artifacts for reuse (e.g., turned into a skill)
+- No new release; approach guidance only
 Category: announcement
 Date: 2026-12-16
 URL: https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts
 
 ## Rethinking Claude Code best practices
-- Playbook by Lydia Hallie for long-running, low-supervision Claude Code sessions; best practices shift from prompt wording to setup (model, harness, environment).
-- Trim outdated CLAUDE.md emphasis (IMPORTANT/MUST); use `/doctor prompt-audit`; turn hard rules into deny rules, hooks, or CI checks.
-- Auto mode is the default permission mode (classifier approves/blocks); deny rules are checked first; `/sandbox` enforces OS-level limits (not a full security boundary).
-- Write acceptance tests first, add a `verify` skill, and use a Stop hook (exit 2 sends failures back to Claude).
-- Cited study: ~14% of testers caught a planted dangerous command vs 89% blocked by auto mode; still review high-risk changes.
+- Playbook by Lydia Hallie: best practices shift from prompting to configuring your setup for long-running, often unattended sessions
+- Steering: trim CLAUDE.md, use /doctor prompt-audit
+- Approving: use auto mode, remove broad allow rules, set autoMode trust
+- Checking: acceptance tests first, verify skill, Stop hook (exit code 2 sends Claude back)
+- Orchestrating plus deterministic guardrails: deny rules in settings.json and sandbox (not a security boundary); CI/review on every PR
 Category: announcement
 Date: 2026-12-16
 URL: https://claude.dev/blog/rethinking-claude-code-best-practices/
 
 ## Let users sign up and connect to your plugin with their Claude account
-- Beta "Sign in with Claude" lets users create accounts or log in to supported plugins with their Claude account.
-- Developers add it to their plugin's MCP server and their own app or login page.
-- About 20+ plugins already support it (Sentry, Vercel, Zapier, etc.); HubSpot and Plaud coming soon.
-- Reduces sign-up drop-off for developers; one less login for users; no added credits or usage change.
-- Available on Free, Pro, Max, Ultra, and Team; works with admin auto-connect for Team/Enterprise.
+- Beta "Sign in with Claude" for plugins, added via the plugin's MCP server
+- Live for Airtable, Supabase, Vercel, Zapier; HubSpot and Plaud coming soon
+- Helps developers reduce sign-up drop-off; existing users can link accounts
+- Users add suggested plugins without a separate login
+- Open on Free, Pro, Max, Ultra, Team; account creation and login only, no credits or plan usage
 Category: feature update
 Date: 2026-12-16
 URL: https://claude.com/resources/articles/connect-plugins-with-claude-account
 
 ## Advancing Claude for Microsoft 365
-- Claude add-ins for Outlook, Excel, Word, and PowerPoint get updates.
-- Outlook now generally available on all paid plans: email catch-up, draft replies, saved writing-style feedback, recurring meetings.
-- Word redlining redesigned: all tracked changes listed in one place with expanded sidebar (helps legal review).
-- PowerPoint follows company templates better, picks better charts, works on multiple slides.
-- Enterprise controls: Compliance API/OpenTelemetry review, customer-managed keys, Purview sensitivity-label blocking, Enterprise Admin Console (beta).
+- Claude for Outlook now generally available on all paid plans, joining Excel, PowerPoint, Word add-ins
+- Outlook: unread email catch-up, draft replies, saved style feedback, recurring meetings
+- Word redlining lists all tracked changes with wider sidebar; PowerPoint better template adherence and chart choice
+- Enterprise: Compliance API review, OpenTelemetry streaming, customer-managed keys; deploy via M365 admin center
+- Bedrock, Vertex AI, Foundry, or own-gateway customers manage via Enterprise Admin Console (beta)
 Category: feature update
 Date: 2026-12-16
 URL: https://claude.com/resources/articles/claude-for-microsoft-365-enterprise
-
-## Making Claude Science easier to use and share
-- Claude Science (research tool: database search, long analyses, GPU jobs on own clusters, figures with code) moves from standalone app into Claude web and desktop.
-- Team/Enterprise users can share work and monitor long-running analyses from other computers or mobile.
-- Standalone app available until Dec 16, 2026 (Pro/Max/Ultra/Team) and Jan 8, 2027 (Enterprise); migrate via claude.ai/move-claude-science and reconnect lab machines.
-- Beta, included in paid plans at no added cost.
-- Life Sciences Verification Program available for biology research orgs.
-Category: feature update
-Date: 2026-12-15
-URL: https://claude.com/resources/articles/claude-science-easier-to-use-and-share
-
-## Bringing Salesforce into Claude
-- Salesforce plugin built with Salesforce, with 37 skills (account research, call prep, pipeline review, CRM updates).
-- Now generally available on Team and Enterprise; admins connect once and choose access groups.
-- Claude respects each seller's Salesforce permissions and asks approval before writing changes.
-- Sends daily briefs, drafts follow-ups; 14,000 Salesforce sellers use it (GitLab, Siemens, Legora).
-- No training on customer data by default on Team/Enterprise.
-Category: feature update
-Date: 2026-12-15
-URL: https://claude.com/resources/articles/salesforce-in-claude
-
-## Introducing a model router for Claude Enterprise
-- Beta "Auto" model router: becomes default in model picker, choosing Haiku 5.5, Sonnet 5.5, or Opus 5.5 plus effort level from each chat's first message.
-- Admins enable org-wide or per custom role; overrides existing model/effort limits; new Analytics page tracks usage and spend.
-- Unavailable for Efficient mode members, zero data retention, and HIPAA-ready setups.
-- Haiku for simple, Sonnet for everyday, Opus for multi-step/high-stakes; chats mostly stay on one model for prompt cache.
-- Anthropic testing found roughly cost neutral overall; varies by org.
-Category: feature update
-Date: 2026-12-14
-URL: https://claude.com/resources/articles/auto-model-router
-
-## Introducing the reseller program for the Claude Partner Network
-- New reseller program: local partners sell Claude and own the commercial relationship.
-- Launched in Japan and Korea with nine partners (Classmethod, NEC, Samsung SDS, LG CNS, etc.).
-- One agreement and one bill in local currency; can resell Claude on Amazon Bedrock.
-- Partner staff can earn certification via Anthropic Partner Academy.
-- More partners/countries planned; $100 million committed to training, support, and marketing.
-Category: announcement
-Date: 2026-12-14
-URL: https://claude.com/resources/articles/introducing-reseller-program
-
-## Don't let infrastructure slow down your agent build
-- Guide by Alexander Bricken on infrastructure needed to take custom Claude agents to production.
-- Delays stem from data, access, and infrastructure; 14 of 15 forward deployed engineers said needed infrastructure wasn't ready at start.
-- Seven-part stack: backend access/capacity, test case schema, MCP gateway, agent runtime, observability, eval harness, release CI/CD.
-- Request dependencies in week one; assign ownership across agent, system-owner, and security/governance teams.
-- Prototypes and single-call tasks may not need the full stack.
-Category: announcement
-Date: 2026-12-14
-URL: https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build
-
-## Make your own phone widgets with Claude
-- Claude can build custom Home Screen widgets for iPhone, iPad, and Android from a description; beta on Pro, Max, Ultra.
-- Widgets can pull from one connected app or approved sites and use Claude itself (e.g., meeting summaries).
-- Refresh every ~15-60 minutes; pause if Claude app unopened for 7 days; Android adds scrolling lists, input, wallpaper matching.
-- Limits: beta quality, no sharing yet, most health/finance connectors unsupported, counts toward usage limits.
-- Requires updated app and iOS 26.4+ or Android 12+.
-Category: feature update
-Date: 2026-12-14
-URL: https://claude.com/resources/articles/make-widgets

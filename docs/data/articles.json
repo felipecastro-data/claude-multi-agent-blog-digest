@@ -1,44 +1,44 @@
 [
   {
-    "title": "Making Claude Science easier to use and share",
+    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
     "category": "feature update",
-    "date": "2026-12-15",
-    "summary": "Claude Science, a research tool for database search, long analyses, GPU jobs on your own clusters, and figures with code, moves from a standalone app into Claude on web and desktop. Team and Enterprise users can share work and monitor long-running analyses from other computers or mobile, and the standalone app remains available until Dec 16, 2026 (Pro, Max, Ultra, and Team) and Jan 8, 2027 (Enterprise), with migration at claude.ai/move-claude-science. The feature is in beta at no added cost on paid plans, and a Life Sciences Verification Program is available for biology research orgs.",
-    "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
+    "date": "2026-12-17",
+    "summary": "Enterprise Frontier Safeguards (EFS) zero data retention (ZDR) is now in public beta and can be extended to a company's own customers, not only internal use. It is available on Claude Platform, AWS, Amazon Bedrock, and Google Cloud, with Microsoft Foundry coming soon, and adds cross-request misuse-pattern monitoring plus per-customer User Profiles for restrictions. It lets regulated customers in areas like banking and legal use frontier models without data stored by Anthropic or the cloud provider.",
+    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
   },
   {
-    "title": "Bringing Salesforce into Claude",
+    "title": "Talk instead of type with Claude in more apps and languages",
     "category": "feature update",
-    "date": "2026-12-15",
-    "summary": "The Salesforce plugin, built with Salesforce and offering 37 skills for account research, call prep, pipeline review, and CRM updates, is now generally available on Team and Enterprise. Admins connect once and choose access groups, and Claude respects each seller's Salesforce permissions and asks for approval before writing changes. It sends daily briefs and drafts follow-ups, is used by 14,000 sellers including teams at GitLab, Siemens, and Legora, and does not train on customer data by default on Team and Enterprise.",
-    "url": "https://claude.com/resources/articles/salesforce-in-claude"
+    "date": "2026-12-17",
+    "summary": "Voice and dictation in Claude expanded across apps, languages, and tasks. Quick write (beta) on desktop dictates into most apps but is not yet on Team or Enterprise, dictation grew from 23 to 60 languages, and voice mode grew from 15 to 50. Live translation (beta) on iPhone and Android supports two-person conversations, and voice mode can build slides or update spreadsheets.",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
   },
   {
-    "title": "Rethinking Claude Code best practices",
+    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
     "category": "announcement",
-    "date": "2026-12-16",
-    "summary": "A playbook by Lydia Hallie for long-running, low-supervision Claude Code sessions argues that best practices are shifting from prompt wording to setup, including model, harness, and environment. It recommends trimming outdated CLAUDE.md emphasis, running /doctor prompt-audit, and turning hard rules into deny rules, hooks, or CI checks, with acceptance tests, a verify skill, and a Stop hook. It also notes that auto mode is now the default permission mode, that /sandbox is not a full security boundary, and that in a cited study about 14% of testers caught a planted dangerous command versus 89% blocked by auto mode, so high-risk changes still need review.",
-    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+    "date": "2026-12-18",
+    "summary": "Morgan Stanley built Claude-powered agents for finance and fund administration that trace information across systems and investigate mismatched records, called breaks. Its controllers' agent processed 18,000 breaks in the first month and was built in under five months on Sonnet 4.6, with a move to Opus 5.5 planned, while Fund Services is embedding agents across reconciliations, NAV, investor servicing, reporting, and tax. Professionals remain accountable for oversight and controls.",
+    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
   },
   {
-    "title": "Don't let infrastructure slow down your agent build",
+    "title": "How to evaluate new models: four best practices from six teams",
     "category": "announcement",
-    "date": "2026-12-14",
-    "summary": "A guide by Alexander Bricken covers the infrastructure needed to take custom Claude agents to production, noting that delays usually stem from data, access, and infrastructure, and that 14 of 15 forward deployed engineers said needed infrastructure was not ready at the start. It lays out a seven-part stack (backend access and capacity, test case schema, MCP gateway, agent runtime, observability, eval harness, and release CI/CD) and advises requesting dependencies in week one and assigning ownership across agent, system-owner, and security teams. Prototypes and single-call tasks may not need the full stack.",
-    "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
+    "date": "2026-12-17",
+    "summary": "A guide from Optiver, Rogo, Deloitte, Walleye, Factory, and Box offers four practices for evaluating new Claude models: build evals from real work graded by domain experts rather than public benchmarks, test every effort setting, and score latency and cost alongside accuracy. One finding is that Opus 5.5 at medium effort roughly matched Opus 5 at extra-high effort with about half the reasoning budget, and Factory made medium its default. Teams should retire tasks every model passes and re-test with each new model.",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
   },
   {
-    "title": "Advancing Claude for Microsoft 365",
-    "category": "feature update",
-    "date": "2026-12-16",
-    "summary": "Claude for Outlook is now generally available on all paid plans, joining the Excel, PowerPoint, and Word add-ins. Outlook learns from draft feedback and supports recurring meetings, Word shows tracked changes in one sidebar list, and PowerPoint follows company templates more closely, picks better charts, and builds multiple slides at once. Enterprise admins get Compliance API, OpenTelemetry streaming, customer-managed keys, and Purview sensitivity label blocking, and install through the Microsoft 365 admin center.",
-    "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "T-Mobile, with 140M+ customers, uses Claude Code and its in-house NexCode platform across engineering, where MIRA, a Claude-powered tool, investigates customer issues and proposes fixes. NexCode doubled T-Life feature delivery speed and release cadence, and MIRA cut root-cause time by over half for straightforward API failures. Engineers still review all AI code and fixes, and security and governance reviews were completed.",
+    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
   },
   {
-    "title": "Let users sign up and connect to your plugin with their Claude account",
-    "category": "feature update",
-    "date": "2026-12-16",
-    "summary": "A beta \"Sign in with Claude\" option lets users sign up for and connect to plugins with their Claude account instead of a separate login. Developers add it through the plugin's MCP server or their own app or site, and eligible orgs can link billing on Claude Platform. It is available on Free, Pro, Max, Ultra, and Team and covers login only, not Claude credits or usage, with Airtable, Zapier, Vercel, and monday.com supported and HubSpot and Plaud coming soon.",
-    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Anthropic's guide to starting an AI-native software development lifecycle lists prerequisites such as weekly Claude Code use, agent access to the codebase and tickets, and one-command tests. It recommends picking speed, quality, and risk metrics, mapping idea-to-production, and fixing the longest-wait bottleneck with one team in shadow mode first. The updated guide adds Claude Ship and Claude Security, maturity levels, review policies, and legacy and monorepo guidance, and notes that rollout should be incremental.",
+    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
   }
 ]
