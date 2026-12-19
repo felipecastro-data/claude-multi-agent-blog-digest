@@ -1,5 +1,33 @@
 [
   {
+    "title": "Rethinking Claude Code best practices",
+    "category": "feature update",
+    "date": "2026-12-16",
+    "summary": "Lydia Hallie's playbook on claude.dev shifts Claude Code best practices from prompt wording to setup for long-running sessions. It recommends trimming outdated CLAUDE.md rules, using auto mode with explicit trusted repos and hosts, and enforcing checks through scripts, a Stop hook, and CI. Cloud threads do not load repo deny rules or hooks, so CI must cover that gap.",
+    "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  },
+  {
+    "title": "How the Claude Code team uses Artifacts",
+    "category": "feature update",
+    "date": "2026-12-16",
+    "summary": "The Claude Code team describes how it uses Claude Artifacts, separating ephemeral artifacts meant for a single moment from living artifacts that are updated regularly and need an owner. Connectors pull live data when an artifact is opened, and stored data is capped at 100MB by default. The team recommends saving the prompts or layouts of ephemeral artifacts, for example as a reusable skill, before discarding them.",
+    "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+  },
+  {
+    "title": "Salesforce's Meir Amiel on why safeguards belong in architecture",
+    "category": "announcement",
+    "date": "2026-12-18",
+    "summary": "In an interview, Salesforce's Chief Trust and Infrastructure Officer argues that trust must be built into the foundational layer rather than added later, using Anthropic's Enterprise Frontier Safeguards (private beta) as the example. Automated review is machine-only and ephemeral, analyzing content in memory without retaining it and limiting outputs to defined findings. Security leaders should ask who holds keys, where data lives, and whether operators can access running systems, which matters for customers with sensitive data or strict regulation.",
+    "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+  },
+  {
+    "title": "Seven security projects for defenders to start now",
+    "category": "announcement",
+    "date": "2026-12-18",
+    "summary": "Michael Moore's second article in the 'Giving defenders the advantage' series lays out seven security projects: agent-usable observability, a current estate map, resilient infrastructure, shorter patch timelines, AI security review on every change, faster incident planning, and post-quantum migration. Each project has a small first step, such as timing answers to 10 incident questions. It notes that only 26% of known exploited vulnerabilities were fully remediated in 2025, down from 38%, and recommends an owner, budget, and metric for each project.",
+    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+  },
+  {
     "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
     "category": "feature update",
     "date": "2026-12-17",
@@ -12,33 +40,5 @@
     "date": "2026-12-17",
     "summary": "Voice and dictation in Claude expanded across apps, languages, and tasks. Quick write (beta) on desktop dictates into most apps but is not yet on Team or Enterprise, dictation grew from 23 to 60 languages, and voice mode grew from 15 to 50. Live translation (beta) on iPhone and Android supports two-person conversations, and voice mode can build slides or update spreadsheets.",
     "url": "https://claude.com/resources/articles/talk-instead-of-type"
-  },
-  {
-    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "Morgan Stanley built Claude-powered agents for finance and fund administration that trace information across systems and investigate mismatched records, called breaks. Its controllers' agent processed 18,000 breaks in the first month and was built in under five months on Sonnet 4.6, with a move to Opus 5.5 planned, while Fund Services is embedding agents across reconciliations, NAV, investor servicing, reporting, and tax. Professionals remain accountable for oversight and controls.",
-    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
-  },
-  {
-    "title": "How to evaluate new models: four best practices from six teams",
-    "category": "announcement",
-    "date": "2026-12-17",
-    "summary": "A guide from Optiver, Rogo, Deloitte, Walleye, Factory, and Box offers four practices for evaluating new Claude models: build evals from real work graded by domain experts rather than public benchmarks, test every effort setting, and score latency and cost alongside accuracy. One finding is that Opus 5.5 at medium effort roughly matched Opus 5 at extra-high effort with about half the reasoning budget, and Factory made medium its default. Teams should retire tasks every model passes and re-test with each new model.",
-    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
-  },
-  {
-    "title": "How T-Mobile uses Claude to reimagine the customer experience",
-    "category": "announcement",
-    "date": "2026-12-17",
-    "summary": "T-Mobile, with 140M+ customers, uses Claude Code and its in-house NexCode platform across engineering, where MIRA, a Claude-powered tool, investigates customer issues and proposes fixes. NexCode doubled T-Life feature delivery speed and release cadence, and MIRA cut root-cause time by over half for straightforward API failures. Engineers still review all AI code and fixes, and security and governance reviews were completed.",
-    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
-  },
-  {
-    "title": "The path to an AI-native SDLC: where and how to start",
-    "category": "announcement",
-    "date": "2026-12-17",
-    "summary": "Anthropic's guide to starting an AI-native software development lifecycle lists prerequisites such as weekly Claude Code use, agent access to the codebase and tickets, and one-command tests. It recommends picking speed, quality, and risk metrics, mapping idea-to-production, and fixing the longest-wait bottleneck with one team in shadow mode first. The updated guide adds Claude Ship and Claude Security, maturity levels, review policies, and legacy and monorepo guidance, and notes that rollout should be incremental.",
-    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
   }
 ]
