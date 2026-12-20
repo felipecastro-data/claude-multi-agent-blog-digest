@@ -1,5 +1,33 @@
 [
   {
+    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+    "category": "announcement",
+    "date": "2026-12-18",
+    "summary": "Morgan Stanley built Claude-powered agents for finance and fund administration. Its controller agent (Claude Sonnet 4.6, built in under five months) processed 18,000 breaks in its first month, with a planned move to Opus 5.5, while Morgan Stanley Fund Services plans to embed agents in reconciliations, NAV, reporting, and tax. Humans remain accountable for oversight, controls, and outcomes, showing how firms can scale with client complexity without matching manual effort.",
+    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box share four practices for evaluating new models. They recommend building evals from real work with domain experts (Rogo used 928 tasks and about 15,656 criteria), re-testing every effort level per model (Optiver found Opus 5.5 at medium matched Opus 5 at extra-high with about half the reasoning budget), and scoring beyond pass/fail on cost, latency, consistency, and false alarms. This matters because public benchmarks are saturating, so evals must be maintained and hardened over time.",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+  },
+  {
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "This T-Mobile customer story describes how Claude is used across its software engineering teams. Claude helped map thousands of systems and ship the T-Mix plan (launched Nov 5) in a few months, while the NexCode platform doubled T-Life feature pace and app release cadence and caught 70% of critical issues at first review. The MIRA tool cut root-cause time by more than half for simple API failures, and engineers still review and approve all fixes.",
+    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
+  },
+  {
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "This guide explains how to move the software development lifecycle to AI-native practices one bottleneck at a time. It lists prerequisites such as weekly Claude Code use, telemetry, a sandbox, and a named owner, then three steps: set speed and quality targets with risk tiers, map idea-to-production to find the longest wait, and fix it with one team in shadow mode first. It matters because faster coding alone just moves the backlog into review and release.",
+    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+  },
+  {
     "title": "Rethinking Claude Code best practices",
     "category": "feature update",
     "date": "2026-12-16",
@@ -12,33 +40,5 @@
     "date": "2026-12-16",
     "summary": "The Claude Code team describes how it uses Claude Artifacts, separating ephemeral artifacts meant for a single moment from living artifacts that are updated regularly and need an owner. Connectors pull live data when an artifact is opened, and stored data is capped at 100MB by default. The team recommends saving the prompts or layouts of ephemeral artifacts, for example as a reusable skill, before discarding them.",
     "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
-  },
-  {
-    "title": "Salesforce's Meir Amiel on why safeguards belong in architecture",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "In an interview, Salesforce's Chief Trust and Infrastructure Officer argues that trust must be built into the foundational layer rather than added later, using Anthropic's Enterprise Frontier Safeguards (private beta) as the example. Automated review is machine-only and ephemeral, analyzing content in memory without retaining it and limiting outputs to defined findings. Security leaders should ask who holds keys, where data lives, and whether operators can access running systems, which matters for customers with sensitive data or strict regulation.",
-    "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
-  },
-  {
-    "title": "Seven security projects for defenders to start now",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "Michael Moore's second article in the 'Giving defenders the advantage' series lays out seven security projects: agent-usable observability, a current estate map, resilient infrastructure, shorter patch timelines, AI security review on every change, faster incident planning, and post-quantum migration. Each project has a small first step, such as timing answers to 10 incident questions. It notes that only 26% of known exploited vulnerabilities were fully remediated in 2025, down from 38%, and recommends an owner, budget, and metric for each project.",
-    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
-  },
-  {
-    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-    "category": "feature update",
-    "date": "2026-12-17",
-    "summary": "Enterprise Frontier Safeguards (EFS) zero data retention (ZDR) is now in public beta and can be extended to a company's own customers, not only internal use. It is available on Claude Platform, AWS, Amazon Bedrock, and Google Cloud, with Microsoft Foundry coming soon, and adds cross-request misuse-pattern monitoring plus per-customer User Profiles for restrictions. It lets regulated customers in areas like banking and legal use frontier models without data stored by Anthropic or the cloud provider.",
-    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
-  },
-  {
-    "title": "Talk instead of type with Claude in more apps and languages",
-    "category": "feature update",
-    "date": "2026-12-17",
-    "summary": "Voice and dictation in Claude expanded across apps, languages, and tasks. Quick write (beta) on desktop dictates into most apps but is not yet on Team or Enterprise, dictation grew from 23 to 60 languages, and voice mode grew from 15 to 50. Live translation (beta) on iPhone and Android supports two-person conversations, and voice mode can build slides or update spreadsheets.",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type"
   }
 ]
