@@ -1,5 +1,33 @@
 [
   {
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "category": "announcement",
+    "date": "2026-12-21",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 for coding, analysis, and design, with Opus 5.6 offering stronger vision and spatial skills and more careful self-checking, and Sonnet 5.6 being more dependable on high-volume tasks and now the Free plan default. Pricing is unchanged at $4/$20 per million input/output tokens for Opus (fast mode $8/$40, up to 2.5x faster) and $2/$10 for Sonnet, with availability on Claude Platform, AWS, Google Cloud, and Microsoft Foundry and up to 2x usage limits on eligible paid plans from Dec 21 to Jan 3. Safeguards in bio, cyber, cryptography, and LLM pretraining research may redirect some requests to earlier models.",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+    "title": "Getting the most out of Opus 5.6",
+    "category": "announcement",
+    "date": "2026-12-21",
+    "summary": "Addy Osmani's guide recommends giving Opus 5.6 the full problem, a goal, a test or score to check against, and a time limit, plus showing drawings and screenshots directly and asking it to flag conflicts between sources. It advises planning review rounds with specific feedback, using fresh subagents as critics, and setting testing expectations (for example in CLAUDE.md) because the model runs more checks by default. Opus 5.6 suits visual, 3D, and scored open problems, Fable 5.2 is still recommended for leading agents and multi-day work, and users should start at medium effort.",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Six teams share four practices for evaluating new models: build evals from real work, such as Rogo's 928-task finance research benchmark, and re-test effort levels per model, since Optiver found Opus 5.5 at medium matched Opus 5 at extra-high with 53% fewer output tokens. Teams should score beyond pass/fail, including tokens, cost, time, tool calls, consistency, and false alarms. They should also audit the eval itself and keep it current by retiring tasks that every model passes.",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+  },
+  {
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "T-Mobile (140M+ customers) is bringing more engineering in-house, and its NexCode platform doubled T-Life feature delivery speed and caught 70% of critical issues at first review. The Claude-powered MIRA tool cut root-cause time for straightforward API failures by more than half. Engineers approve fixes and review AI code, and security and governance reviews preceded the expansion.",
+    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
+  },
+  {
     "title": "Turn ideas into physical objects with Claude 3D Builds",
     "category": "announcement",
     "date": "2026-12-21",
@@ -12,33 +40,5 @@
     "date": "2026-12-17",
     "summary": "Companies building on Claude can now extend zero data retention (ZDR) through Enterprise Frontier Safeguards (EFS) to their own eligible customers, not just for internal use. EFS adds automated monitoring across many requests where legacy ZDR screened only individual requests, and per-customer User Profile IDs let access be restricted for one customer instead of the whole organization. Anthropic does not retain, human-review, or train on the data, which is stored in the company's or customer's own S3 or Google Cloud Storage; it is in public beta on Claude Platform, Claude Platform on AWS, Bedrock, and Google Cloud, with Microsoft Foundry coming.",
     "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
-  },
-  {
-    "title": "Talk instead of type with Claude in more apps and languages",
-    "category": "feature update",
-    "date": "2026-12-17",
-    "summary": "Quick write (beta) lets users dictate, draft, or edit in almost any app from the Mac, Windows, or Linux desktop app on Free, Pro, Max, and Ultra plans, and live translation (beta) arrives on iPhone and Android for Pro, Max, and Ultra. Dictation grows from 23 to 60 languages (non-English in beta) and voice mode from 15 to 50, and voice mode can handle tasks while you talk. Quick write listens only while its shortcut is held and does not store audio, though text is saved and it does not work in terminals or password fields.",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type"
-  },
-  {
-    "title": "Seven security projects for defenders to start now",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "This guide lists seven projects for hardening against AI-enabled attacks: observability, an asset map, resilient infrastructure, faster patching, AI review of changes, overlapping-incident planning, and post-quantum migration. It cites a September compromise that went from a stolen developer token to full cloud admin in about three hours, and Verizon data showing fully fixed known exploited vulnerabilities fell from 38% to 26% while median time rose from 32 to 43 days. Each project has a first step, and teams should track a baseline metric and assign an owner and budget.",
-    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
-  },
-  {
-    "title": "Salesforce's Meir Amiel on why safeguards belong in architecture",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "In an interview, Salesforce's President and Chief Trust and Infrastructure Officer explains that security and privacy capabilities for Enterprise Frontier Safeguards were developed with Anthropic at the architecture level, not just as policy. Automated review is machine-only and ephemeral, with content not retained and outputs limited to defined findings. Safeguards must not undermine data privacy, regulatory obligations, or customers' ability to audit controls, because without a governed path to AI, employees may adopt their own tools and create risk.",
-    "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
-  },
-  {
-    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "Morgan Stanley built Claude-powered agents for finance and fund administration. Its controller agent (Claude Sonnet 4.6, built in under five months) processed 18,000 breaks in its first month, with a planned move to Opus 5.5, while Morgan Stanley Fund Services plans to embed agents in reconciliations, NAV, reporting, and tax. Humans remain accountable for oversight, controls, and outcomes, showing how firms can scale with client complexity without matching manual effort.",
-    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
   }
 ]
