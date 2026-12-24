@@ -1,5 +1,33 @@
 [
   {
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "category": "feature update",
+    "date": "2026-12-21",
+    "summary": "Claude 3D Builds is a new beta artifact type for designing 3D objects from a description, photo, sketch, or CAD file, with refinement by chat or comments and export for 3D printing or hand-building. It adds physics simulations, early stress tests, parts lists, fabrication steps, and assembly instructions, and is available on Pro, Max, and Ultra plans. It lets non-CAD users engineer objects, though load-bearing or safety parts still need real-world testing.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+  },
+  {
+    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+    "category": "feature update",
+    "date": "2026-12-17",
+    "summary": "In public beta, companies building on Claude can offer eligible customers zero data retention (ZDR), extending EFS ZDR beyond internal company use. Data sits in customer- or company-supplied S3 or Google Cloud Storage with no Anthropic human review or training use, User Profiles separate customer traffic, and automated monitoring flags misuse patterns, with flagged Safety Cases reviewed by the storage owner. This opens frontier models to strict-retention sectors such as banking and law.",
+    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box describe how they test models on real work. Optiver found Opus 5.5 at medium effort scored 75.7% versus 75.0% for Opus 5 at extra-high, with 53% fewer output tokens, while Deloitte found Opus 5.5 at lowest effort caught 72% of known bugs versus 56% for Opus 5 at high. The practices are to build evals from real tasks, re-test all effort levels, score latency, cost, and consistency, and retire saturated tasks, though results are self-reported and workload-specific.",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+  },
+  {
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "T-Mobile shares how it uses Claude across its software engineering teams to reimagine the customer experience. Claude helped launch T-Mix plan personalization in a few months, NexCode doubled feature speed and release cadence for the T-Life app, and MIRA cut root-cause investigation time by more than half for straightforward API failures. Engineers still approve code and fixes, and security and governance reviews preceded expansion.",
+    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
+  },
+  {
     "title": "Talk instead of type with Claude in more apps and languages",
     "category": "feature update",
     "date": "2026-12-17",
@@ -12,33 +40,5 @@
     "date": "2026-12-18",
     "summary": "In an interview, Salesforce's President and Chief Trust and Infrastructure Officer argues that safeguards belong in architecture, not just policy. Salesforce is in the Enterprise Frontier Safeguards private beta with Anthropic, and its safety review is automated, ephemeral, and in memory, with customer content not retained by the review system. He advises checking key control, data residency, operator access, and failure handling, warning that without a secure, governed path to AI, customers build their own and add risk.",
     "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
-  },
-  {
-    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "Morgan Stanley built an agent in under five months on Sonnet 4.6 to investigate month-end record mismatches, which is now in production and processed 18,000 in its first month, with a move to Opus 5.5 planned. Morgan Stanley Fund Services (350+ hedge fund clients, nearly $1T under administration) is adding Opus 5.5 agents to reconciliations, NAV, reporting, and tax work. Staff remain accountable for oversight and outcomes, and shared tooling and monitoring let teams extend agents instead of rebuilding them.",
-    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
-  },
-  {
-    "title": "Seven security projects for defenders to start now",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "Anthropic lists seven longer-term security projects for defenders, since attackers now move much faster (one token-to-cloud-admin compromise took about three hours). The projects cover agent-usable observability, a live asset map, resilience such as immutable backups and denied egress, faster patching, AI security review on every change, faster incident response, and post-quantum migration. It recommends patching critical internet-facing flaws within 24 hours and giving each project an owner, budget, and metric starting from a measured baseline.",
-    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
-  },
-  {
-    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
-    "category": "announcement",
-    "date": "2026-12-21",
-    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 for coding, analysis, and design, with Opus 5.6 offering stronger vision and spatial skills and more careful self-checking, and Sonnet 5.6 being more dependable on high-volume tasks and now the Free plan default. Pricing is unchanged at $4/$20 per million input/output tokens for Opus (fast mode $8/$40, up to 2.5x faster) and $2/$10 for Sonnet, with availability on Claude Platform, AWS, Google Cloud, and Microsoft Foundry and up to 2x usage limits on eligible paid plans from Dec 21 to Jan 3. Safeguards in bio, cyber, cryptography, and LLM pretraining research may redirect some requests to earlier models.",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-  },
-  {
-    "title": "Getting the most out of Opus 5.6",
-    "category": "announcement",
-    "date": "2026-12-21",
-    "summary": "Addy Osmani's guide recommends giving Opus 5.6 the full problem, a goal, a test or score to check against, and a time limit, plus showing drawings and screenshots directly and asking it to flag conflicts between sources. It advises planning review rounds with specific feedback, using fresh subagents as critics, and setting testing expectations (for example in CLAUDE.md) because the model runs more checks by default. Opus 5.6 suits visual, 3D, and scored open problems, Fable 5.2 is still recommended for leading agents and multi-day work, and users should start at medium effort.",
-    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
   }
 ]

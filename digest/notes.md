@@ -1,99 +1,99 @@
 ## Claude Opus 5.6 and Claude Sonnet 5.6
-- New models for coding, analysis and design; Opus 5.6 improves vision, spatial reasoning, front-end and 3D work; Sonnet 5.6 is more reliable at high volume and is the Free plan default.
-- Pricing unchanged: Opus $4/$20, Sonnet $2/$10 per million input/output tokens.
-- On Claude Platform, AWS, Google Cloud, Microsoft Foundry and paid apps; holiday usage limits up to 2x on eligible paid plans (Dec 21-Jan 3).
-- Classifiers in high-risk areas (e.g. cyber, biology) redirect flagged requests to earlier models; false positives expected.
-- Anthropic reports the models matched or beat recent ones on 10 of 11 alignment measures.
+- New models for coding, analysis and design; Opus 5.6 improves vision, spatial reasoning and self-checking at $4/$20 per million input/output tokens, same as Opus 5.5
+- Sonnet 5.6 keeps prior pricing, is more dependable on high-volume tasks, and is now the Free plan default
+- Opus 5.6 scored 73.0% on Terminal-Bench 4.1 (Opus 5.5: 69.2%); Sonnet 5.6 found 94% of planted errors in an external 540-page audit (5.5: 65%)
+- Bio, cyber, cryptography and LLM pretraining classifiers redirect some requests to earlier models; may block legitimate work
+- Holiday usage limits up to 2x on eligible paid plans, Dec 21 to Jan 3
 Category: announcement
 Date: 2026-12-21
 URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
 
 ## Turn ideas into physical objects with Claude 3D Builds
-- New artifact type: describe an object and Claude builds a 3D model you refine in chat.
-- Includes physics simulation and stress testing; real-world testing still advised for load-bearing or safety uses.
-- Outputs parts lists, build instructions, printable templates and files for 3D printing or CAD.
-- Beta on Pro, Max and Ultra; uses more of plan limits than a typical chat.
-- Lets people without CAD experience design custom objects.
+- New beta artifact type for designing 3D objects from a description, photo, sketch or CAD file
+- Refine by chat or comments, then export for 3D printing or hand-building
+- Offers physics simulations, early stress tests, parts lists, fabrication steps and assembly instructions
+- Available on Pro, Max and Ultra plans, building on Opus 5.6 and Sonnet 5.6 spatial reasoning
+- Lets non-CAD users engineer objects; load-bearing or safety parts still need real-world testing
 Category: feature update
 Date: 2026-12-21
 URL: https://claude.com/resources/articles/claude-3d-builds
 
 ## Getting the most out of Opus 5.6
-- Guidance by Addy Osmani: give the whole problem plus a way to measure success (tests or a score), and leave the steps open.
-- Attach source drawings or screenshots rather than describing them; ask it to flag mismatches.
-- Iterate with specific feedback and use a fresh subagent to critique work.
-- It tests more by default; cap in CLAUDE.md or set a time target; start at medium effort.
-- API: for agentic coding set max_tokens to 128,000 and stream; don't modify earlier messages when returning thinking.
+- Addy Osmani playbook on bigger tasks, drawings/screenshots, mouse-driven work and self-checking
+- Opus 5.6 reads visuals better and is more precise with a mouse than 5.5, but self-checks more, which can slow tasks
+- Authors' tests: 98 wins, 2 draws, 0 losses vs 5.5 at chess-engine building match; solved 144-piece jigsaw 5/5 (5.5: none)
+- Advice: give the full problem plus a way to verify results; set a testing budget in CLAUDE.md to avoid over-verification
+- Fable 5.2 still recommended for some work, such as leading agents and long unattended runs
 Category: announcement
 Date: 2026-12-21
 URL: https://claude.dev/blog/getting-the-most-out-of-opus-5-6/
 
 ## Salesforce's Meir Amiel on why safeguards belong in architecture
-- Interview with Salesforce's President and Chief Trust and Infrastructure Officer.
-- Salesforce is in the Enterprise Frontier Safeguards private beta with Anthropic.
-- Safety review is automated, ephemeral and in memory; customer content is not retained by the review system.
-- Amiel: without a secure, governed path to AI, customers create their own, adding risk.
-- Advises checking architecture, not just policy: key control, data residency, operator access, failure handling.
+- Interview with Salesforce's Chief Trust and Infrastructure Officer on frontier model safeguards
+- Salesforce is in the Enterprise Frontier Safeguards private beta with Anthropic
+- Automated review is machine-only and in-memory; customer content is not retained, outputs limited to defined findings and signals
+- Advises security leaders to check who holds keys, where data lives, operator access and failure behavior
+- Amiel says more work remains to meet some organizations' trust expectations
 Category: announcement
 Date: 2026-12-18
 URL: https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture
 
 ## Morgan Stanley works with Claude to investigate financial differences and help fund administration
-- Agent investigates month-end record mismatches ("breaks"); processed 18,000 in its first month.
-- Built in under five months on Sonnet 4.6, now in production; move to Opus 5.5 planned.
-- Morgan Stanley Fund Services (350+ hedge fund clients, nearly $1T under administration) is adding Opus 5.5 agents to reconciliations, NAV, reporting and tax work.
-- Staff remain accountable for oversight and outcomes.
-- Shared tooling and monitoring let teams extend agents instead of rebuilding.
+- Case study on AI agents for finance operations and fund administration
+- Agent on Sonnet 4.6, built in under five months, processed 18,000 record mismatches ("breaks") in its first month; move to Opus 5.5 planned
+- Fund Services (350+ hedge fund clients, nearly $1T assets under administration) is embedding Opus 5.5 agents in reconciliations, NAV, reporting, tax and more
+- Frees staff from manual work for analysis and judgment
+- Staff remain accountable for oversight, controls and outcomes
 Category: announcement
 Date: 2026-12-18
 URL: https://claude.com/resources/articles/morgan-stanley-works-with-claude
 
 ## Seven security projects for defenders to start now
-- Longer-term defender projects; attackers now move much faster (one token-to-cloud-admin compromise took about three hours).
-- Projects: agent-usable observability, live asset map, resilience (immutable backups, deny egress), faster patching, AI security review on every change, faster incident response, post-quantum migration.
-- Recommends patching critical internet-facing flaws within 24 hours.
-- Anthropic plans to finish its own post-quantum migration in H1 2027.
-- Give each project an owner, budget and metric, starting from a measured baseline.
+- Second post in "Giving defenders the advantage" series, by Cybersecurity Lead Michael Moore
+- Covers observability, asset mapping, resilience, faster patching, AI review/threat modeling, incident response and post-quantum cryptography
+- Longer-term work than earlier guidance; AI can now do much of what used to stall it
+- Urgency: Unit 42 reports exfiltration within 72 minutes in fastest cases; Verizon DBIR shows full KEV remediation fell from 38% to 26%
+- Give each project an owner, budget and tracked metric; baseline now
 Category: announcement
 Date: 2026-12-18
 URL: https://claude.com/resources/articles/seven-security-projects-defenders-start-now
 
 ## How to evaluate new models: four best practices from six teams
-- Practices from Optiver, Rogo, Deloitte, Walleye Capital, Factory and Box.
-- Build evals from real tasks, reference answers and rubrics.
-- Re-test every effort level on new models; use the lowest that meets the quality bar.
-- Measure latency, cost and run-to-run consistency, not just pass/fail.
-- Audit the eval itself; retire saturated tasks and add harder ones.
+- How Optiver, Rogo, Deloitte, Walleye Capital, Factory and Box test models on real work
+- Optiver: Opus 5.5 at medium effort scored 75.7% vs Opus 5 at extra-high 75.0%, with 53% fewer output tokens
+- Deloitte: Opus 5.5 at lowest effort caught 72% of known bugs vs 56% for Opus 5 at high
+- Practices: evals from real tasks, re-test all effort levels, score latency/cost/consistency, retire saturated tasks
+- Helps balance quality and cost; results are self-reported and workload-specific
 Category: announcement
 Date: 2026-12-17
 URL: https://claude.com/resources/articles/how-teams-evaluate-new-models
 
 ## Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers
-- Companies building on Claude can now offer ZDR to their eligible customers (public beta), including the most capable models.
-- Previously EFS ZDR covered only a company's internal use.
-- Adds automated cross-request misuse monitoring on storage controlled by the customer or company; Anthropic stores no customer data.
-- Both the company and its customers must be eligible.
-- Helps serve regulated sectors such as banking and legal.
+- Public beta: companies building on Claude can offer eligible customers zero data retention (ZDR)
+- Extends EFS ZDR beyond internal company use; adds automated monitoring for misuse patterns across requests
+- Data sits in customer- or company-supplied S3 or Google Cloud Storage; no Anthropic human review or training use
+- User Profiles separate customer traffic; flagged Safety Cases are reviewed by the storage owner
+- Opens frontier models to strict-retention sectors such as banking and law
 Category: feature update
 Date: 2026-12-17
 URL: https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards
 
 ## How T-Mobile uses Claude to reimagine the customer experience
-- T-Mobile expanded Claude across software engineering teams.
-- Helped deliver the T-Mix plan-personalization offering (launched Nov 5) in a few months.
-- Its NexCode platform reportedly doubled new feature delivery speed in the T-Life app and catches 70% of critical issues at first review.
-- MIRA issue-investigation system more than halved root-cause time for simple API failures.
-- Engineers approve proposed fixes before they ship.
+- Customer story on Claude across T-Mobile's software engineering teams
+- Helped launch T-Mix plan personalization in a few months; powers work via NexCode and MIRA tools
+- NexCode doubled feature speed and release cadence for the T-Life app
+- MIRA cut root-cause investigation time by more than half for straightforward API failures
+- Engineers still approve code and fixes; security and governance reviews preceded expansion
 Category: announcement
 Date: 2026-12-17
 URL: https://claude.com/resources/articles/how-t-mobile-uses-claude
 
 ## Talk instead of type with Claude in more apps and languages
-- Quick write (beta) on Mac, Windows and Linux: dictate, draft or edit in almost any app (not terminals or password fields); Free, Pro, Max, Ultra.
-- Live translation (beta) for two people sharing one phone, iOS and Android; Pro, Max, Ultra.
-- Dictation grows from 23 to 60 languages, voice mode from 15 to 50 (non-English in beta).
-- Voice mode can now do tasks like slides, documents and spreadsheets (Pro, Max, Ultra, Team).
-- Quick write not yet on Team or Enterprise.
+- Beta quick write: dictate, draft or edit in most Mac, Windows and Linux apps (Free, Pro, Max, Ultra; not Team/Enterprise)
+- Dictation grows from 23 to 60 languages, voice mode from 15 to 50; non-English in beta
+- Live translation on one shared iPhone or Android phone (Pro, Max, Ultra)
+- Voice mode can carry out tasks, such as making slides, while the user keeps talking
+- Audio is not stored; text is saved and not used for training unless flagged for safety review
 Category: feature update
 Date: 2026-12-17
 URL: https://claude.com/resources/articles/talk-instead-of-type
