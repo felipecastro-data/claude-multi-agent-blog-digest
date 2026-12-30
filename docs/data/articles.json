@@ -1,44 +1,44 @@
 [
   {
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "category": "feature update",
+    "date": "2026-12-21",
+    "summary": "Claude 3D Builds is a new beta artifact type that generates 3D models from text descriptions, which can be refined through chat and part-level comments. It includes built-in physics simulations and stress tests, though real-world testing is still advised for load-bearing or safety items, and it provides a parts list, fabrication and assembly steps, and exports for 3D printing or CAD. It lowers the barrier to physical design without CAD experience, and is available on Pro, Max and Ultra, using more of plan limits than a typical chat.",
+    "url": "https://claude.com/resources/articles/claude-3d-builds"
+  },
+  {
+    "title": "Getting the most out of Opus 5.6",
+    "category": "announcement",
+    "date": "2026-12-21",
+    "summary": "Practical guidance for Opus 5.6: give it the whole problem plus a score or test to check against while leaving the steps open, and send drawings and screenshots directly, since its vision is more reliable than 5.5. It self-tests more by default, so cap testing in CLAUDE.md or set a time target, and Fable 5.2 remains the pick for leading agents and multi-day runs. For the API, use max_tokens 128,000 with streaming and check stop_reason before parsing structured output.",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+  },
+  {
+    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+    "category": "announcement",
+    "date": "2026-12-18",
+    "summary": "Morgan Stanley and Anthropic built agents that investigate exceptions in finance and fund administration, and the agent processed 18,000 reconciliation breaks in its first month, suggesting actions for controller review. Built in under five months on Sonnet 4.6 and now in production with a planned move to Opus 5.5, the work sits alongside Fund Services (350+ hedge fund clients) embedding Opus 5.5 agents in reconciliations, NAV, reporting and tax. Staff keep oversight and controls while shifting toward judgment work.",
+    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Six teams share four practices for evaluating new models: build evals from real work with domain experts, since public benchmarks miss your data and conventions, and re-test effort levels per model (Optiver saw Opus 5.5 medium beat Opus 5 extra-high, 75.7% vs 75.0%, with 53% fewer output tokens). Score latency, cost, consistency, misses and false alarms across repeated runs, and check the eval itself by retiring saturated tasks and adding harder ones.",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+  },
+  {
+    "title": "The path to an AI-native SDLC: where and how to start",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Prerequisites for an AI-native software development lifecycle include weekly real use of Claude Code, agent access to code and tickets, sandbox limits, one-command tests and named owners. The guide recommends setting one speed and one quality metric, tiering changes by risk, and building a small eval set from past incidents, reverts and missed bugs. It advises fixing the longest wait first with one team, running new agents in shadow mode, and expanding only if speed improves and reverts stay flat.",
+    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
+  },
+  {
     "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
     "category": "feature update",
     "date": "2026-12-17",
     "summary": "Enterprise Frontier Safeguards is now in public beta and lets companies building on Claude extend zero data retention (ZDR) to their own customers, not just internal use. Automated misuse monitoring runs on storage the company or customer controls, with no Anthropic storage or human review, and a per-customer User Profile ID lets Anthropic restrict a single customer, provided both the company and customer are eligible. It helps strict-data sectors such as banks use the most capable models, and is available on Claude Platform (native and AWS), Bedrock and Google Cloud, with Microsoft Foundry coming soon.",
     "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
-  },
-  {
-    "title": "Talk instead of type with Claude in more apps and languages",
-    "category": "feature update",
-    "date": "2026-12-17",
-    "summary": "Quick write (beta) dictates, writes or edits in almost any app on the desktop app for Mac, Windows and Linux, and Live translation (beta) arrives on iPhone and Android for Pro, Max and Ultra. Dictation grows from 23 to 60 languages and voice mode from 15 to 50, with non-English support in beta. Quick write is available on Free, Pro, Max and Ultra but not yet Team or Enterprise, does not work in terminals or password fields, and audio isn't stored, though requests and cleaned-up dictations are saved as text.",
-    "url": "https://claude.com/resources/articles/talk-instead-of-type"
-  },
-  {
-    "title": "Seven security projects for defenders to start now",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "The article lays out seven security projects for defenders: agent-usable observability, an asset map, resilient infrastructure, faster patching, AI security review on every change, overlapping-incident planning, and post-quantum migration. It points to faster attacks, including one compromise that went from stolen token to full cloud admin in about three hours, and to Verizon's 2026 DBIR finding that only 26% of CISA known exploited vulnerabilities were fully remediated in 2025, down from 38%. It recommends patching critical internet-facing flaws within 24 hours and giving each project an owner, budget line, baseline metric and small first step.",
-    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
-  },
-  {
-    "title": "How T-Mobile uses Claude to reimagine the customer experience",
-    "category": "announcement",
-    "date": "2026-12-17",
-    "summary": "T-Mobile has expanded its use of Claude across engineering, and the T-Mix wireless plan was built in a few months with its help. Claude Code maps complex systems into knowledge graphs before code changes, the in-house NexCode platform doubled T-Life feature delivery speed and catches 70% of critical issues at first review, and the Claude-powered MIRA cut root-cause time by more than half for straightforward API failures. Engineers still validate AI-generated code and decide what ships.",
-    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
-  },
-  {
-    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
-    "category": "announcement",
-    "date": "2026-12-21",
-    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, with Opus improving most in vision, front-end, charts/documents and 3D, and Sonnet described as more capable and dependable and the Free plan default. Opus 5.6 scores 57.6% on FrontierCode 2.0 (vs 47.3% for 5.5) and Sonnet 52.1% (vs 42.2%), with pricing unchanged at $4/$20 (Opus) and $2/$10 (Sonnet) per million input/output tokens. The models are available on Claude Platform, AWS, Google Cloud and Microsoft Foundry, and eligible paid plans get up to 2x usage limits from Dec 21 to Jan 3.",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-  },
-  {
-    "title": "Salesforce's Meir Amiel on why safeguards belong in architecture",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "In an interview, Salesforce's Chief Trust and Infrastructure Officer argues that security, privacy and controls should be built into architecture from the start rather than only set by policy, citing Enterprise Frontier Safeguards (now in public beta). Its safety review is automated and ephemeral, analyzing content in memory without retaining it. Leaders should ask who holds keys, where data lives, who can access it and what is retained, since employees may adopt AI on their own without a governed path.",
-    "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
   }
 ]
