@@ -1,5 +1,26 @@
 [
   {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "category": "announcement",
+    "date": "2026-12-21",
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 for coding, analysis and design, with Opus 5.6 improving vision and spatial awareness and checking its own work more, and Sonnet 5.6 now the Free plan default. Pricing is $4/$20 per million input/output tokens for Opus and $2/$10 for Sonnet, matching predecessors, and the models are available on Claude Platform, AWS, Google Cloud, Microsoft Foundry and paid plans. Bio, cyber, cryptography and some AI research classifiers redirect blocked requests to earlier models, Anthropic reports matched or better results on most misalignment measures, and eligible paid plans get a holiday usage boost of up to 2x from Dec 21 to Jan 3.",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+    "title": "Salesforce's Meir Amiel on why safeguards belong in architecture",
+    "category": "announcement",
+    "date": "2026-12-18",
+    "summary": "In an interview, Salesforce's President and Chief Trust and Infrastructure Officer explains that Salesforce is in the Enterprise Frontier Safeguards private beta. Its automated review is machine-only, runs in memory and does not retain customer content, and safeguards must cover frontier risks while preserving privacy, compliance and auditability. He advises asking who holds keys, where data lives, and what happens on failure or compromise.",
+    "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+  },
+  {
+    "title": "Seven security projects for defenders to start now",
+    "category": "announcement",
+    "date": "2026-12-18",
+    "summary": "A longer-term follow-up to the quick-start steps in the \"Giving defenders the advantage\" series, this guide recommends centralizing and normalizing logs while treating log content read by agents as untrusted. It also advises isolating backup and identity credentials with immutable, regularly tested backups, and running an agent security review on every PR, prioritized by exploitability and reachability rather than CVSS alone. It cites Verizon DBIR finding that only 26% of CISA KEVs were fully remediated in 2025, down from 38%.",
+    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+  },
+  {
     "title": "Turn ideas into physical objects with Claude 3D Builds",
     "category": "feature update",
     "date": "2026-12-21",
@@ -19,26 +40,5 @@
     "date": "2026-12-18",
     "summary": "Morgan Stanley and Anthropic built agents that investigate exceptions in finance and fund administration, and the agent processed 18,000 reconciliation breaks in its first month, suggesting actions for controller review. Built in under five months on Sonnet 4.6 and now in production with a planned move to Opus 5.5, the work sits alongside Fund Services (350+ hedge fund clients) embedding Opus 5.5 agents in reconciliations, NAV, reporting and tax. Staff keep oversight and controls while shifting toward judgment work.",
     "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
-  },
-  {
-    "title": "How to evaluate new models: four best practices from six teams",
-    "category": "announcement",
-    "date": "2026-12-17",
-    "summary": "Six teams share four practices for evaluating new models: build evals from real work with domain experts, since public benchmarks miss your data and conventions, and re-test effort levels per model (Optiver saw Opus 5.5 medium beat Opus 5 extra-high, 75.7% vs 75.0%, with 53% fewer output tokens). Score latency, cost, consistency, misses and false alarms across repeated runs, and check the eval itself by retiring saturated tasks and adding harder ones.",
-    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
-  },
-  {
-    "title": "The path to an AI-native SDLC: where and how to start",
-    "category": "announcement",
-    "date": "2026-12-17",
-    "summary": "Prerequisites for an AI-native software development lifecycle include weekly real use of Claude Code, agent access to code and tickets, sandbox limits, one-command tests and named owners. The guide recommends setting one speed and one quality metric, tiering changes by risk, and building a small eval set from past incidents, reverts and missed bugs. It advises fixing the longest wait first with one team, running new agents in shadow mode, and expanding only if speed improves and reverts stay flat.",
-    "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
-  },
-  {
-    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
-    "category": "feature update",
-    "date": "2026-12-17",
-    "summary": "Enterprise Frontier Safeguards is now in public beta and lets companies building on Claude extend zero data retention (ZDR) to their own customers, not just internal use. Automated misuse monitoring runs on storage the company or customer controls, with no Anthropic storage or human review, and a per-customer User Profile ID lets Anthropic restrict a single customer, provided both the company and customer are eligible. It helps strict-data sectors such as banks use the most capable models, and is available on Claude Platform (native and AWS), Bedrock and Google Cloud, with Microsoft Foundry coming soon.",
-    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
   }
 ]
