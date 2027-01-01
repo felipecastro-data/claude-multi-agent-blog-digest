@@ -1,5 +1,33 @@
 [
   {
+    "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+    "category": "feature update",
+    "date": "2026-12-17",
+    "summary": "Zero data retention (ZDR) with Enterprise Frontier Safeguards is now in public beta, letting companies building on Claude offer it to eligible customers, including with Fable 5.2. Previously EFS ZDR covered only a company's internal use, and automated monitoring detects misuse patterns across requests on customer- or company-controlled infrastructure while Anthropic stores no customer data. It helps regulated sectors and is available on Claude Platform, AWS, Bedrock and Google Cloud, with Microsoft Foundry coming.",
+    "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+  },
+  {
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "category": "feature update",
+    "date": "2026-12-17",
+    "summary": "Quick write (beta) dictates into almost any app from the Mac, Windows and Linux desktop app, dictation grows from 23 to 60 languages, and voice mode from 15 to 50 (non-English in beta). Live translation (beta) arrives on iPhone and Android for Pro, Max and Ultra, and voice mode can now carry out tasks such as making slides. Quick write listens only while its shortcut is held and takes no screenshots.",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+  },
+  {
+    "title": "How T-Mobile uses Claude to reimagine the customer experience",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "T-Mobile expanded its use of Claude across software engineering, and Claude helped build T-Mix (launched November 5) in a few months. The in-house NexCode platform doubled T-Life feature delivery speed with 70% of critical issues caught in first review, and the MIRA agent traces customer issues and proposes fixes, cutting root-cause time by over half for simple API failures. Engineers still approve every fix.",
+    "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
+  },
+  {
+    "title": "How to evaluate new models: four best practices from six teams",
+    "category": "announcement",
+    "date": "2026-12-17",
+    "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory and Box test models on their own real work as public benchmarks saturate. Newer models at lower effort can match older ones at higher effort (Optiver saw Opus 5.5 medium match Opus 5 extra-high with 53% fewer output tokens), so teams score beyond accuracy on false alarms, cost, time, tokens and run-to-run consistency. Teams keep evals current by retiring tasks every model passes and treat the eval as a product, not a one-time report.",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
+  },
+  {
     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
     "category": "announcement",
     "date": "2026-12-21",
@@ -12,33 +40,5 @@
     "date": "2026-12-18",
     "summary": "In an interview, Salesforce's President and Chief Trust and Infrastructure Officer explains that Salesforce is in the Enterprise Frontier Safeguards private beta. Its automated review is machine-only, runs in memory and does not retain customer content, and safeguards must cover frontier risks while preserving privacy, compliance and auditability. He advises asking who holds keys, where data lives, and what happens on failure or compromise.",
     "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
-  },
-  {
-    "title": "Seven security projects for defenders to start now",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "A longer-term follow-up to the quick-start steps in the \"Giving defenders the advantage\" series, this guide recommends centralizing and normalizing logs while treating log content read by agents as untrusted. It also advises isolating backup and identity credentials with immutable, regularly tested backups, and running an agent security review on every PR, prioritized by exploitability and reachability rather than CVSS alone. It cites Verizon DBIR finding that only 26% of CISA KEVs were fully remediated in 2025, down from 38%.",
-    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
-  },
-  {
-    "title": "Turn ideas into physical objects with Claude 3D Builds",
-    "category": "feature update",
-    "date": "2026-12-21",
-    "summary": "Claude 3D Builds is a new beta artifact type that generates 3D models from text descriptions, which can be refined through chat and part-level comments. It includes built-in physics simulations and stress tests, though real-world testing is still advised for load-bearing or safety items, and it provides a parts list, fabrication and assembly steps, and exports for 3D printing or CAD. It lowers the barrier to physical design without CAD experience, and is available on Pro, Max and Ultra, using more of plan limits than a typical chat.",
-    "url": "https://claude.com/resources/articles/claude-3d-builds"
-  },
-  {
-    "title": "Getting the most out of Opus 5.6",
-    "category": "announcement",
-    "date": "2026-12-21",
-    "summary": "Practical guidance for Opus 5.6: give it the whole problem plus a score or test to check against while leaving the steps open, and send drawings and screenshots directly, since its vision is more reliable than 5.5. It self-tests more by default, so cap testing in CLAUDE.md or set a time target, and Fable 5.2 remains the pick for leading agents and multi-day runs. For the API, use max_tokens 128,000 with streaming and check stop_reason before parsing structured output.",
-    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
-  },
-  {
-    "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
-    "category": "announcement",
-    "date": "2026-12-18",
-    "summary": "Morgan Stanley and Anthropic built agents that investigate exceptions in finance and fund administration, and the agent processed 18,000 reconciliation breaks in its first month, suggesting actions for controller review. Built in under five months on Sonnet 4.6 and now in production with a planned move to Opus 5.5, the work sits alongside Fund Services (350+ hedge fund clients) embedding Opus 5.5 agents in reconciliations, NAV, reporting and tax. Staff keep oversight and controls while shifting toward judgment work.",
-    "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
   }
 ]
